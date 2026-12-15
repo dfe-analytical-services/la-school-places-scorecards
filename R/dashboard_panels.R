@@ -615,6 +615,12 @@ panel_scorecard <- function() {
                         "Average cost of additional mainstream school places"
                       )),
                       p(textOutput("cost_title")),
+                      p(
+                        "Alternative data on the Cost of providing additional school places can be found ",
+                        a("here", href = "https://explore-education-statistics.service.gov.uk/find-statistics/cost-of-providing-additional-school-places/2025"),
+                        ". We will update the Local Authority School Places Scorecards with more recent data at the earliest opportunity.",
+                        style = "color:red;"
+                      ),
                       p(em(
                         "Local authority average costs are not shown due to incomplete coverage and completeness. Only national average costs and number of projects for England are shown."
                       ))
