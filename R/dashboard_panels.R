@@ -616,8 +616,8 @@ panel_scorecard <- function() {
                       )),
                       p(textOutput("cost_title")),
                       p(
-                        "Alternative data on the Cost of providing additional school places can be found ",
-                        a("here", href = "https://explore-education-statistics.service.gov.uk/find-statistics/cost-of-providing-additional-school-places/2025"),
+                        "In December 2026, the department published an alternative approach to assessing the cost of providing an additional pupil place, which can be found",
+                        a("here", href = "https://www.gov.uk/government/publications/cost-of-providing-additional-school-places-2022-to-2025"),
                         ". We will update the Local Authority School Places Scorecards with more recent data at the earliest opportunity.",
                         style = "color:red;"
                       ),
