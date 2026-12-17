@@ -35,8 +35,8 @@ jobs:
         if: runner.os == 'macOS'
         run: |
           brew install gettext libpng
-          echo "PKG_CPPFLAGS=-I$(brew --prefix)/include" >> "$GITHUB_ENV"
-          echo "PKG_LIBS=-L$(brew --prefix)/lib" >> "$GITHUB_ENV"
+          echo "CPPFLAGS=-I$(brew --prefix libpng)/include" >> "$GITHUB_ENV"
+          echo "LDFLAGS=-L$(brew --prefix gettext)/lib -L$(brew --prefix libpng)/lib" >> "$GITHUB_ENV"
 
       - name: Cache R packages
         if: runner.os != 'Windows'
