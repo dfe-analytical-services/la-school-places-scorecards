@@ -31,12 +31,14 @@ jobs:
         with:
           use-public-rspm: true
 
-      - name: Install macOS system dependencies
+       - name: Install macOS system dependencies
         if: runner.os == 'macOS'
+        shell: bash
         run: |
           brew install gettext libpng
-          echo "CPPFLAGS=-I$(brew --prefix libpng)/include" >> "$GITHUB_ENV"
-          echo "LDFLAGS=-L$(brew --prefix gettext)/lib -L$(brew --prefix libpng)/lib" >> "$GITHUB_ENV"
+
+          echo "CPATH=$(brew --prefix libpng)/include" >> "$GITHUB_ENV"
+          echo "LIBRARY_PATH=$(brew --prefix gettext)/lib:$(brew --prefix libpng)/lib" >> "$GITHUB_ENV"
 
       - name: Cache R packages
         if: runner.os != 'Windows'
