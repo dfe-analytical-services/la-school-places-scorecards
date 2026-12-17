@@ -37,7 +37,7 @@ jobs:
         run: |
           brew install gettext libpng
 
-          echo "CPATH=$(brew --prefix libpng)/include" >> "$GITHUB_ENV"
+          echo "CPATH=$(brew --prefix gettext)/include:$(brew --prefix libpng)/include" >> "$GITHUB_ENV"
           echo "LIBRARY_PATH=$(brew --prefix gettext)/lib:$(brew --prefix libpng)/lib" >> "$GITHUB_ENV"
 
       - name: Cache R packages
