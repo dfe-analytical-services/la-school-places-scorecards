@@ -4,7 +4,7 @@ test_that("Migrated shinytest test: UI_tests.R", {
   app <- AppDriver$new(load_timeout = 1e+05)
 
   listInputs <- c("LA_choice", "navlistPanel", "phase_choice", "tabs")
-  
+
 
   # 1. Does it load  -------------------------------------------------------------------------------------------------------------------
   message("Running test 1.")
@@ -19,14 +19,14 @@ test_that("Migrated shinytest test: UI_tests.R", {
     "data_description",
     "total_funding_box", "pupil_growth", "estimated_additional_places",
     "estimated_spare_places", "label_estimate_y1",
-    "label_estimate_y3" 
+    "label_estimate_y3"
   ))
   testthat::expect_true(
     app$get_js(
       "document.querySelector('#places_chart_england svg') !== null"
     )
   )
- 
+
   # 3. Do the values change when you select a different LA?-------------------------------
   message("Running test 3.")
   app$set_inputs(LA_choice = "Hertfordshire")
@@ -41,7 +41,7 @@ test_that("Migrated shinytest test: UI_tests.R", {
       "document.querySelector('#places_chart svg') !== null"
     )
   )
-  
+
   # 4. Do the values change when you select a different phase?-------------------------------
   app$set_inputs(phase_choice = "Secondary")
   app$expect_values(input = listInputs, output = c(
@@ -50,7 +50,7 @@ test_that("Migrated shinytest test: UI_tests.R", {
     "estimated_spare_places", "label_estimate_y1",
     "label_estimate_y3"
   ))
-  
+
   # 5. Do the values stay the same when you select a different quality measure?-------------------------------
   message("Running test 5.")
   app$set_inputs(tabs = "forecast")
@@ -76,14 +76,14 @@ test_that("Migrated shinytest test: UI_tests.R", {
   app$set_inputs(tabs = "preference")
   app$expect_values(input = listInputs, output = c(
     "prefT3_ENG",
-    "PrefT3_LA" 
+    "PrefT3_LA"
   ))
   testthat::expect_true(
     app$get_js(
       "document.querySelector('#preference_p svg') !== null"
     )
   )
-  
+
   # 7. Does the values in the preference tab change when you select England? ------------------------------
   message("Running test 7.")
   app$set_inputs(LA_choice = "England")
@@ -96,7 +96,7 @@ test_that("Migrated shinytest test: UI_tests.R", {
       "document.querySelector('#preference_p svg') !== null"
     )
   )
-  
+
 
   # 8. Does the values in the preference tab change when you select a different Phase? ------------------------------
   message("Running test 8.")
@@ -110,7 +110,7 @@ test_that("Migrated shinytest test: UI_tests.R", {
       "document.querySelector('#preference_p svg') !== null"
     )
   )
-  
+
   # 9. Does the values in the preference tab stay the same when you select a different quality measure? ------------------------------
   # app$setInputs(chart_choice = "Ofsted",wait_=FALSE, values_=FALSE)
   message("Running test 9.")
@@ -129,14 +129,14 @@ test_that("Migrated shinytest test: UI_tests.R", {
   app$set_inputs(tabs = "quality")
   app$expect_values(input = listInputs, output = c(
     "England_GO_places",
-   "no_rating_line"
+    "no_rating_line"
   ))
   testthat::expect_true(
     app$get_js(
       "document.querySelector('#quality_chart svg') !== null"
     )
   )
-  
+
 
   # 11. Do the values in the quality tab change when you select Progress 8? ------------------------------
   message("Running test 11.")
@@ -144,7 +144,7 @@ test_that("Migrated shinytest test: UI_tests.R", {
   # app$setInputs(chart_choice = "Progress 8")
   app$expect_values(input = listInputs, output = c(
     "England_GO_places",
-     "no_rating_line"
+    "no_rating_line"
   ))
   testthat::expect_true(
     app$get_js(
@@ -171,7 +171,7 @@ test_that("Migrated shinytest test: UI_tests.R", {
   message("Running test 13.")
   app$expect_values(input = listInputs, output = c(
     "England_GO_places",
-     "no_rating_line"
+    "no_rating_line"
   ))
   testthat::expect_true(
     app$get_js(
