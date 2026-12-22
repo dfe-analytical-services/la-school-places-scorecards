@@ -8,27 +8,263 @@
   "output": {
     "data_description": "Data for primary state-funded school places in England",
     "estimated_additional_places": {
-      "html": "<div class=\"small-box bg-blue\">\n  <div class=\"inner\">\n    <h3>27,870<\/h3>\n    <p>Estimated additional primary places needed to meet demand in 2026/27<\/p>\n  <\/div>\n<\/div>",
+      "html": "<div class=\"card bslib-card bslib-mb-spacing html-fill-item html-fill-container bslib-value-box bg-info\" data-bslib-card-init data-require-bs-caller=\"card() value_box()\" data-require-bs-version=\"5 5\">\n  <div class=\"card-body bslib-gap-spacing html-fill-item html-fill-container\" style=\"margin-top:auto;margin-bottom:auto;flex:1 1 auto;\">\n    <div class=\"value-box-area html-fill-item html-fill-container\">\n      <p class=\"value-box-title\">Estimated additional primary places needed to meet demand in 2027/28<\/p>\n      <p class=\"value-box-value\">18,520<\/p>\n    <\/div>\n  <\/div>\n  <script data-bslib-card-init>bslib.Card.initializeAllCards();<\/script>\n<\/div>",
       "deps": [
-
+        {
+          "name": "htmltools-fill",
+          "version": "0.5.9",
+          "src": {
+            "href": "htmltools-fill-0.5.9"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "fill.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-js",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-js-0.11.0"
+          },
+          "meta": null,
+          "script": [
+            {
+              "src": "components.min.js"
+            },
+            {
+              "src": "web-components.min.js",
+              "type": "module"
+            }
+          ],
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-css",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-css-0.11.0"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "components.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-tag-require",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-tag-require-0.11.0"
+          },
+          "meta": null,
+          "script": "tag-require.js",
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        }
       ]
     },
     "estimated_spare_places": {
-      "html": "<div class=\"small-box bg-blue\">\n  <div class=\"inner\">\n    <h3>14.7%<\/h3>\n    <p>Estimated percentage of spare primary places in 2026/27<\/p>\n  <\/div>\n<\/div>",
+      "html": "<div class=\"card bslib-card bslib-mb-spacing html-fill-item html-fill-container bslib-value-box bg-info\" data-bslib-card-init data-require-bs-caller=\"card() value_box()\" data-require-bs-version=\"5 5\">\n  <div class=\"card-body bslib-gap-spacing html-fill-item html-fill-container\" style=\"margin-top:auto;margin-bottom:auto;flex:1 1 auto;\">\n    <div class=\"value-box-area html-fill-item html-fill-container\">\n      <p class=\"value-box-title\">Estimated percentage of spare primary places in 2027/28<\/p>\n      <p class=\"value-box-value\">16.4%<\/p>\n    <\/div>\n  <\/div>\n  <script data-bslib-card-init>bslib.Card.initializeAllCards();<\/script>\n<\/div>",
       "deps": [
-
+        {
+          "name": "htmltools-fill",
+          "version": "0.5.9",
+          "src": {
+            "href": "htmltools-fill-0.5.9"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "fill.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-js",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-js-0.11.0"
+          },
+          "meta": null,
+          "script": [
+            {
+              "src": "components.min.js"
+            },
+            {
+              "src": "web-components.min.js",
+              "type": "module"
+            }
+          ],
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-css",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-css-0.11.0"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "components.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-tag-require",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-tag-require-0.11.0"
+          },
+          "meta": null,
+          "script": "tag-require.js",
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        }
       ]
     },
     "pupil_growth": {
-      "html": "<div class=\"small-box bg-blue\">\n  <div class=\"inner\">\n    <h3>+13.3%<\/h3>\n    <p>Actual change in primary pupil numbers 2009/10 to 2024/25<\/p>\n  <\/div>\n<\/div>",
+      "html": "<div class=\"card bslib-card bslib-mb-spacing html-fill-item html-fill-container bslib-value-box bg-info\" data-bslib-card-init data-require-bs-caller=\"card() value_box()\" data-require-bs-version=\"5 5\">\n  <div class=\"card-body bslib-gap-spacing html-fill-item html-fill-container\" style=\"margin-top:auto;margin-bottom:auto;flex:1 1 auto;\">\n    <div class=\"value-box-area html-fill-item html-fill-container\">\n      <p class=\"value-box-title\">Actual change in primary pupil numbers 2009/10 to 2025/26<\/p>\n      <p class=\"value-box-value\">+11.0%<\/p>\n    <\/div>\n  <\/div>\n  <script data-bslib-card-init>bslib.Card.initializeAllCards();<\/script>\n<\/div>",
       "deps": [
-
+        {
+          "name": "htmltools-fill",
+          "version": "0.5.9",
+          "src": {
+            "href": "htmltools-fill-0.5.9"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "fill.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-js",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-js-0.11.0"
+          },
+          "meta": null,
+          "script": [
+            {
+              "src": "components.min.js"
+            },
+            {
+              "src": "web-components.min.js",
+              "type": "module"
+            }
+          ],
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-css",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-css-0.11.0"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "components.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-tag-require",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-tag-require-0.11.0"
+          },
+          "meta": null,
+          "script": "tag-require.js",
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        }
       ]
     },
     "total_funding_box": {
-      "html": "<div class=\"small-box bg-blue\">\n  <div class=\"inner\">\n    <h3>£14.33bn<\/h3>\n    <p>Total primary and secondary basic need funding to create new places 2011 to 2026<\/p>\n  <\/div>\n<\/div>",
+      "html": "<div class=\"card bslib-card bslib-mb-spacing html-fill-item html-fill-container bslib-value-box bg-info\" data-bslib-card-init data-require-bs-caller=\"card() value_box()\" data-require-bs-version=\"5 5\">\n  <div class=\"card-body bslib-gap-spacing html-fill-item html-fill-container\" style=\"margin-top:auto;margin-bottom:auto;flex:1 1 auto;\">\n    <div class=\"value-box-area html-fill-item html-fill-container\">\n      <p class=\"value-box-title\">Total primary and secondary basic need funding to create new places 2028<\/p>\n      <p class=\"value-box-value\">£15.43bn<\/p>\n    <\/div>\n  <\/div>\n  <script data-bslib-card-init>bslib.Card.initializeAllCards();<\/script>\n<\/div>",
       "deps": [
-
+        {
+          "name": "htmltools-fill",
+          "version": "0.5.9",
+          "src": {
+            "href": "htmltools-fill-0.5.9"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "fill.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-js",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-js-0.11.0"
+          },
+          "meta": null,
+          "script": [
+            {
+              "src": "components.min.js"
+            },
+            {
+              "src": "web-components.min.js",
+              "type": "module"
+            }
+          ],
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-css",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-css-0.11.0"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "components.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-tag-require",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-tag-require-0.11.0"
+          },
+          "meta": null,
+          "script": "tag-require.js",
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        }
       ]
     }
   }

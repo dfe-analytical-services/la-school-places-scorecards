@@ -8,536 +8,90 @@
   "output": {
     "preference_p": {
       "x": {
-        "data": [
-          {
-            "orientation": "h",
-            "width": [
-              0.89999999999999991,
-              0.90000000000000013
-            ],
-            "base": [
-              0,
-              0
-            ],
-            "x": [
-              0.7682317682317682,
-              0.75800000000000001
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "First :  76.9 %",
-              "First :  75.8 %"
-            ],
-            "type": "bar",
-            "textposition": "none",
-            "marker": {
-              "autocolorscale": false,
-              "color": "rgba(8,81,156,1)",
-              "line": {
-                "width": 1.8897637795275593,
-                "color": "transparent"
-              }
-            },
-            "name": "First",
-            "legendgroup": "First",
-            "showlegend": true,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+        "html": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='svg_14cc1264d5533949' viewBox='0 0 1296 576'>\n <defs id='svg_14cc1264d5533949_defs'>\n  <clipPath id='svg_14cc1264d5533949_c1'>\n   <rect x='0' y='0' width='1296' height='576'/>\n  <\/clipPath>\n  <clipPath id='svg_14cc1264d5533949_c2'>\n   <rect x='110.59' y='47.6' width='1179.93' height='406.6'/>\n  <\/clipPath>\n  <clipPath id='svg_14cc1264d5533949_c3'>\n   <rect x='110.59' y='5.48' width='1179.93' height='42.12'/>\n  <\/clipPath>\n <\/defs>\n <g id='svg_14cc1264d5533949_rootg' class='ggiraph-svg-rootg'>\n  <g clip-path='url(#svg_14cc1264d5533949_c1)'>\n   <rect x='0' y='0' width='1296' height='576' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>\n   <rect x='0' y='0' width='1296' height='576' fill='#FFFFFF' fill-opacity='1' stroke='none'/>\n  <\/g>\n  <g clip-path='url(#svg_14cc1264d5533949_c2)'>\n   <polyline points='298.30,454.21 298.30,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='566.47,454.21 566.47,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='834.64,454.21 834.64,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='1102.80,454.21 1102.80,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='110.59,343.32 1290.52,343.32' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='110.59,158.50 1290.52,158.50' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='164.22,454.21 164.22,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='432.39,454.21 432.39,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='700.55,454.21 700.55,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='968.72,454.21 968.72,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='1236.89,454.21 1236.89,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <rect id='svg_14cc1264d5533949_e1' x='164.22' y='260.15' width='813.08' height='166.34' fill='#08519C' fill-opacity='1' stroke='none' title='First :  75.8 %' data-id='2025 Hertfordshire First'/>\n   <rect id='svg_14cc1264d5533949_e2' x='1153.22' y='260.15' width='83.67' height='166.34' fill='#9ECAE1' fill-opacity='1' stroke='none' title='Other :  7.8 %' data-id='2025 Hertfordshire Other'/>\n   <rect id='svg_14cc1264d5533949_e3' x='977.3' y='260.15' width='123.36' height='166.34' fill='#3182BD' fill-opacity='1' stroke='none' title='Second :  11.5 %' data-id='2025 Hertfordshire Second'/>\n   <rect id='svg_14cc1264d5533949_e4' x='1100.66' y='260.15' width='52.56' height='166.34' fill='#6BAED6' fill-opacity='1' stroke='none' title='Third :  4.9 %' data-id='2025 Hertfordshire Third'/>\n   <rect id='svg_14cc1264d5533949_e5' x='164.22' y='75.33' width='831.32' height='166.34' fill='#08519C' fill-opacity='1' stroke='none' title='First :  77.5 %' data-id='2026 Hertfordshire First'/>\n   <rect id='svg_14cc1264d5533949_e6' x='1155.36' y='75.33' width='81.52' height='166.34' fill='#9ECAE1' fill-opacity='1' stroke='none' title='Other :  7.6 %' data-id='2026 Hertfordshire Other'/>\n   <rect id='svg_14cc1264d5533949_e7' x='995.54' y='75.33' width='112.63' height='166.34' fill='#3182BD' fill-opacity='1' stroke='none' title='Second :  10.5 %' data-id='2026 Hertfordshire Second'/>\n   <rect id='svg_14cc1264d5533949_e8' x='1108.17' y='75.33' width='47.2' height='166.34' fill='#6BAED6' fill-opacity='1' stroke='none' title='Third :  4.4 %' data-id='2026 Hertfordshire Third'/>\n   <text id='svg_14cc1264d5533949_e9' x='538.51' y='351.15' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='First :  75.8 %'>75.8%<\/text>\n   <text id='svg_14cc1264d5533949_e10' x='1169.13' y='351.15' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Other :  7.8 %'>7.8%<\/text>\n   <text id='svg_14cc1264d5533949_e11' x='1007.57' y='351.15' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Second :  11.5 %'>11.5%<\/text>\n   <text id='svg_14cc1264d5533949_e12' x='1101.01' y='351.15' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Third :  4.9 %'>4.9%<\/text>\n   <text id='svg_14cc1264d5533949_e13' x='547.63' y='166.33' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='First :  77.5 %'>77.5%<\/text>\n   <text id='svg_14cc1264d5533949_e14' x='1170.2' y='166.33' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Other :  7.6 %'>7.6%<\/text>\n   <text id='svg_14cc1264d5533949_e15' x='1019.6' y='166.33' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Second :  10.5 %'>10.5%<\/text>\n   <text id='svg_14cc1264d5533949_e16' x='1105.84' y='166.33' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Third :  4.4 %'>4.4%<\/text>\n  <\/g>\n  <g clip-path='url(#svg_14cc1264d5533949_c3)'>\n   <text x='596.51' y='39.43' font-size='27pt' font-family='Arial' fill='#1A1A1A' fill-opacity='1'>Hertfordshire<\/text>\n  <\/g>\n  <g clip-path='url(#svg_14cc1264d5533949_c1)'>\n   <text x='143.41' y='479.76' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>0%<\/text>\n   <text x='403.56' y='479.76' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>25%<\/text>\n   <text x='671.73' y='479.76' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>50%<\/text>\n   <text x='939.9' y='479.76' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>75%<\/text>\n   <text x='1200.05' y='479.76' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>100%<\/text>\n   <text x='41.58' y='353.63' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>2025<\/text>\n   <text x='41.58' y='168.81' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>2026<\/text>\n   <rect x='501.87' y='539.07' width='15.86' height='25.27' fill='#08519C' fill-opacity='1' stroke='none'/>\n   <rect x='586.08' y='539.07' width='15.86' height='25.27' fill='#3182BD' fill-opacity='1' stroke='none'/>\n   <rect x='712.01' y='539.07' width='15.86' height='25.27' fill='#6BAED6' fill-opacity='1' stroke='none'/>\n   <rect x='805.87' y='539.07' width='15.86' height='25.27' fill='#9ECAE1' fill-opacity='1' stroke='none'/>\n   <text x='523.92' y='562.01' font-size='21.6pt' font-family='Arial'>First<\/text>\n   <text x='608.14' y='562.01' font-size='21.6pt' font-family='Arial'>Second<\/text>\n   <text x='734.06' y='562.01' font-size='21.6pt' font-family='Arial'>Third<\/text>\n   <text x='827.92' y='562.01' font-size='21.6pt' font-family='Arial'>Other<\/text>\n  <\/g>\n <\/g>\n<\/svg>",
+        "js": null,
+        "uid": "svg_14cc1264d5533949",
+        "ratio": 2.25,
+        "settings": {
+          "tooltip": {
+            "css": ".tooltip_SVGID_ { background-color:white; color:black; padding: 5px; border: 1px solid #ccc; ; position:absolute;pointer-events:none;z-index:9999;}",
+            "placement": "doc",
+            "opacity": 0.9,
+            "offx": 10,
+            "offy": 10,
+            "use_cursor_pos": true,
+            "use_fill": false,
+            "use_stroke": false,
+            "delay_over": 200,
+            "delay_out": 500
           },
-          {
-            "orientation": "h",
-            "width": [
-              0.89999999999999991,
-              0.90000000000000013
-            ],
-            "base": [
-              0.7682317682317682,
-              0.75800000000000001
-            ],
-            "x": [
-              0.1048951048951049,
-              0.11499999999999999
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "Second :  10.5 %",
-              "Second :  11.5 %"
-            ],
-            "type": "bar",
-            "textposition": "none",
-            "marker": {
-              "autocolorscale": false,
-              "color": "rgba(49,130,189,1)",
-              "line": {
-                "width": 1.8897637795275593,
-                "color": "transparent"
-              }
-            },
-            "name": "Second",
-            "legendgroup": "Second",
-            "showlegend": true,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+          "hover": {
+            "css": ".hover_data_SVGID_ { fill-opacity:0.7;cursor:pointer; }",
+            "reactive": true,
+            "nearest_distance": null,
+            "linked": false
           },
-          {
-            "orientation": "h",
-            "width": [
-              0.89999999999999991,
-              0.90000000000000013
-            ],
-            "base": [
-              0.87312687312687309,
-              0.873
-            ],
-            "x": [
-              0.046953046953047028,
-              0.049000000000000044
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "Third :  4.7 %",
-              "Third :  4.9 %"
-            ],
-            "type": "bar",
-            "textposition": "none",
-            "marker": {
-              "autocolorscale": false,
-              "color": "rgba(107,174,214,1)",
-              "line": {
-                "width": 1.8897637795275593,
-                "color": "transparent"
-              }
-            },
-            "name": "Third",
-            "legendgroup": "Third",
-            "showlegend": true,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+          "hover_inv": {
+            "css": ""
           },
-          {
-            "orientation": "h",
-            "width": [
-              0.89999999999999991,
-              0.90000000000000013
-            ],
-            "base": [
-              0.92007992007992012,
-              0.92200000000000004
-            ],
-            "x": [
-              0.079920079920079878,
-              0.077999999999999958
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "Other :  8 %",
-              "Other :  7.8 %"
-            ],
-            "type": "bar",
-            "textposition": "none",
-            "marker": {
-              "autocolorscale": false,
-              "color": "rgba(158,202,225,1)",
-              "line": {
-                "width": 1.8897637795275593,
-                "color": "transparent"
-              }
-            },
-            "name": "Other",
-            "legendgroup": "Other",
-            "showlegend": true,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+          "hover_key": {
+            "css": ".hover_key_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_key_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_key_SVGID_ { fill:orange;stroke:black; }\nline.hover_key_SVGID_, polyline.hover_key_SVGID_ { fill:none;stroke:orange; }\nrect.hover_key_SVGID_, polygon.hover_key_SVGID_, path.hover_key_SVGID_ { fill:orange;stroke:none; }\nimage.hover_key_SVGID_ { stroke:orange; }",
+            "reactive": true
           },
-          {
-            "x": [
-              0.3841158841158841,
-              0.379
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "76.9%",
-              "75.8%"
-            ],
-            "hovertext": [
-              "First :  76.9 %",
-              "First :  75.8 %"
-            ],
-            "textfont": {
-              "size": 15.118110236220474,
-              "color": "rgba(255,255,255,1)"
-            },
-            "type": "scatter",
-            "mode": "text",
-            "hoveron": "points",
-            "name": "First",
-            "legendgroup": "First",
-            "showlegend": false,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+          "hover_theme": {
+            "css": ".hover_theme_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_theme_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_theme_SVGID_ { fill:orange;stroke:black; }\nline.hover_theme_SVGID_, polyline.hover_theme_SVGID_ { fill:none;stroke:orange; }\nrect.hover_theme_SVGID_, polygon.hover_theme_SVGID_, path.hover_theme_SVGID_ { fill:orange;stroke:none; }\nimage.hover_theme_SVGID_ { stroke:orange; }",
+            "reactive": true
           },
-          {
-            "x": [
-              0.82067932067932059,
-              0.8155
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "10.5%",
-              "11.5%"
-            ],
-            "hovertext": [
-              "Second :  10.5 %",
-              "Second :  11.5 %"
-            ],
-            "textfont": {
-              "size": 15.118110236220474,
-              "color": "rgba(255,255,255,1)"
-            },
-            "type": "scatter",
-            "mode": "text",
-            "hoveron": "points",
-            "name": "Second",
-            "legendgroup": "Second",
-            "showlegend": false,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
-          },
-          {
-            "x": [
-              0.89660339660339661,
-              0.89749999999999996
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "4.7%",
-              "4.9%"
-            ],
-            "hovertext": [
-              "Third :  4.7 %",
-              "Third :  4.9 %"
-            ],
-            "textfont": {
-              "size": 15.118110236220474,
-              "color": "rgba(255,255,255,1)"
-            },
-            "type": "scatter",
-            "mode": "text",
-            "hoveron": "points",
-            "name": "Third",
-            "legendgroup": "Third",
-            "showlegend": false,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
-          },
-          {
-            "x": [
-              0.96003996003996006,
-              0.96100000000000008
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "8%",
-              "7.8%"
-            ],
-            "hovertext": [
-              "Other :  8 %",
-              "Other :  7.8 %"
-            ],
-            "textfont": {
-              "size": 15.118110236220474,
-              "color": "rgba(255,255,255,1)"
-            },
-            "type": "scatter",
-            "mode": "text",
-            "hoveron": "points",
-            "name": "Other",
-            "legendgroup": "Other",
-            "showlegend": false,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
-          }
-        ],
-        "layout": {
-          "margin": {
-            "t": 52.30828836308288,
-            "r": 7.3059360730593621,
-            "b": 28.271758682717589,
-            "l": 40.713989207139896
-          },
-          "font": {
-            "color": "rgba(0,0,0,1)",
-            "family": "Arial",
-            "size": 18.596928185969279
-          },
-          "xaxis": {
-            "domain": [
-              0,
-              1
-            ],
-            "automargin": true,
-            "type": "linear",
-            "autorange": false,
-            "range": [
-              -0.050000000000000003,
-              1.05
-            ],
-            "tickmode": "array",
-            "ticktext": [
-              "0%",
-              "25%",
-              "50%",
-              "75%",
-              "100%"
-            ],
-            "tickvals": [
-              0,
-              0.25,
-              0.5,
-              0.75,
-              1
-            ],
-            "categoryorder": "array",
-            "categoryarray": [
-              "0%",
-              "25%",
-              "50%",
-              "75%",
-              "100%"
-            ],
-            "nticks": null,
-            "ticks": "",
-            "tickcolor": null,
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0,
-            "showticklabels": true,
-            "tickfont": {
-              "color": "rgba(77,77,77,1)",
-              "family": "Arial",
-              "size": 14.877542548775427
-            },
-            "tickangle": 0,
-            "showline": false,
-            "linecolor": null,
-            "linewidth": 0,
-            "showgrid": true,
-            "gridcolor": "rgba(235,235,235,1)",
-            "gridwidth": 0.66417600664176002,
-            "zeroline": false,
-            "anchor": "y",
-            "title": "",
-            "hoverformat": ".2f"
-          },
-          "yaxis": {
-            "domain": [
-              0,
-              1
-            ],
-            "automargin": true,
-            "type": "linear",
-            "autorange": false,
-            "range": [
-              0.40000000000000002,
-              2.6000000000000001
-            ],
-            "tickmode": "array",
-            "ticktext": [
-              "2024",
-              "2025"
-            ],
-            "tickvals": [
-              1,
-              2
-            ],
-            "categoryorder": "array",
-            "categoryarray": [
-              "2024",
-              "2025"
-            ],
-            "nticks": null,
-            "ticks": "",
-            "tickcolor": null,
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0,
-            "showticklabels": true,
-            "tickfont": {
-              "color": "rgba(77,77,77,1)",
-              "family": "Arial",
-              "size": 14.877542548775427
-            },
-            "tickangle": 0,
-            "showline": false,
-            "linecolor": null,
-            "linewidth": 0,
-            "showgrid": true,
-            "gridcolor": "rgba(235,235,235,1)",
-            "gridwidth": 0.66417600664176002,
-            "zeroline": false,
-            "anchor": "x",
-            "title": "",
-            "hoverformat": ".2f"
-          },
-          "shapes": [
-            {
-              "type": "rect",
-              "fillcolor": null,
-              "line": {
-                "color": null,
-                "width": 0,
-                "linetype": [
+          "select": {
+            "css": ".select_data_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_data_SVGID_ { stroke:none;fill:red; }\ncircle.select_data_SVGID_ { fill:red;stroke:black; }\nline.select_data_SVGID_, polyline.select_data_SVGID_ { fill:none;stroke:red; }\nrect.select_data_SVGID_, polygon.select_data_SVGID_, path.select_data_SVGID_ { fill:red;stroke:none; }\nimage.select_data_SVGID_ { stroke:red; }",
+            "type": "none",
+            "only_shiny": true,
+            "selected": [
 
-                ]
-              },
-              "yref": "paper",
-              "xref": "paper",
-              "x0": 0,
-              "x1": 1,
-              "y0": 0,
-              "y1": 1
-            },
-            {
-              "type": "rect",
-              "fillcolor": null,
-              "line": {
-                "color": null,
-                "width": 0,
-                "linetype": [
+            ],
+            "linked": false
+          },
+          "select_inv": {
+            "css": ""
+          },
+          "select_key": {
+            "css": ".select_key_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_key_SVGID_ { stroke:none;fill:red; }\ncircle.select_key_SVGID_ { fill:red;stroke:black; }\nline.select_key_SVGID_, polyline.select_key_SVGID_ { fill:none;stroke:red; }\nrect.select_key_SVGID_, polygon.select_key_SVGID_, path.select_key_SVGID_ { fill:red;stroke:none; }\nimage.select_key_SVGID_ { stroke:red; }",
+            "type": "single",
+            "only_shiny": true,
+            "selected": [
 
-                ]
-              },
-              "yref": "paper",
-              "xref": "paper",
-              "x0": 0,
-              "x1": 1,
-              "y0": 0,
-              "y1": 38.256537982565391,
-              "yanchor": 1,
-              "ysizemode": "pixel"
-            }
-          ],
-          "annotations": [
-            {
-              "text": "Hertfordshire",
-              "x": 0.5,
-              "y": 1,
-              "showarrow": false,
-              "ax": 0,
-              "ay": 0,
-              "font": {
-                "color": "rgba(26,26,26,1)",
-                "family": "Arial",
-                "size": 26.567040265670396
-              },
-              "xref": "paper",
-              "yref": "paper",
-              "textangle": 0,
-              "xanchor": "center",
-              "yanchor": "bottom"
-            }
-          ],
-          "showlegend": true,
-          "legend": {
-            "bgcolor": null,
-            "bordercolor": null,
-            "borderwidth": 0,
-            "font": {
-              "color": "rgba(0,0,0,1)",
-              "family": "Arial",
-              "size": 14
-            },
-            "title": "Preference",
-            "orientation": "h",
-            "y": -0.10000000000000001,
-            "x": 0.33000000000000002
+            ]
           },
-          "hovermode": "closest",
-          "barmode": "relative",
-          "uniformtext": {
-            "minsize": 12,
-            "mode": "hide"
+          "select_theme": {
+            "css": ".select_theme_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_theme_SVGID_ { stroke:none;fill:red; }\ncircle.select_theme_SVGID_ { fill:red;stroke:black; }\nline.select_theme_SVGID_, polyline.select_theme_SVGID_ { fill:none;stroke:red; }\nrect.select_theme_SVGID_, polygon.select_theme_SVGID_, path.select_theme_SVGID_ { fill:red;stroke:none; }\nimage.select_theme_SVGID_ { stroke:red; }",
+            "type": "single",
+            "only_shiny": true,
+            "selected": [
+
+            ]
           },
-          "title": {
-            "text": "Chart showing percentage of pupils recieving an offer from their  first, second, third or other place schools, by Local Authority  compared to England",
-            "font": {
-              "color": "#ffffff"
-            }
+          "zoom": {
+            "min": 1,
+            "max": 1,
+            "duration": 300,
+            "default_on": false
+          },
+          "toolbar": {
+            "position": "topright",
+            "pngname": "diagram",
+            "tooltips": null,
+            "fixed": false,
+            "hidden": [
+
+            ],
+            "delay_over": 200,
+            "delay_out": 500
+          },
+          "sizing": {
+            "rescale": true,
+            "width": 1
           }
-        },
-        "config": {
-          "doubleClick": "reset",
-          "modeBarButtonsToAdd": [
-            "hoverclosest",
-            "hovercompare"
-          ],
-          "showSendToCloud": false,
-          "displayModeBar": false
-        },
-        "source": "A",
-        "highlight": {
-          "on": "plotly_click",
-          "persistent": false,
-          "dynamic": false,
-          "selectize": false,
-          "opacityDim": 0.20000000000000001,
-          "selected": {
-            "opacity": 1
-          },
-          "debounce": 0
-        },
-        "shinyEvents": [
-          "plotly_hover",
-          "plotly_click",
-          "plotly_selected",
-          "plotly_relayout",
-          "plotly_brushed",
-          "plotly_brushing",
-          "plotly_clickannotation",
-          "plotly_doubleclick",
-          "plotly_deselect",
-          "plotly_afterplot",
-          "plotly_sunburstclick"
-        ],
-        "base_url": "https://plot.ly"
+        }
       },
       "evals": [
 
@@ -547,82 +101,46 @@
       ],
       "deps": [
         {
-          "name": "setprototypeof",
-          "version": "0.1",
+          "name": "liberation-sans",
+          "version": "0.5.1",
           "src": {
-            "href": "setprototypeof-0.1"
-          },
-          "meta": null,
-          "script": "setprototypeof.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "typedarray",
-          "version": "0.1",
-          "src": {
-            "href": "typedarray-0.1"
-          },
-          "meta": null,
-          "script": "typedarray.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "jquery",
-          "version": "3.5.1",
-          "src": {
-            "href": "jquery-3.5.1"
-          },
-          "meta": null,
-          "script": "jquery.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "crosstalk",
-          "version": "1.2.1",
-          "src": {
-            "href": "crosstalk-1.2.1"
-          },
-          "meta": null,
-          "script": "js/crosstalk.min.js",
-          "stylesheet": "css/crosstalk.min.css",
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "plotly-htmlwidgets-css",
-          "version": "2.11.1",
-          "src": {
-            "href": "plotly-htmlwidgets-css-2.11.1"
+            "href": "liberation-sans-0.5.1"
           },
           "meta": null,
           "script": null,
-          "stylesheet": "plotly-htmlwidgets.css",
+          "stylesheet": "css/liberation-sans.css",
           "head": null,
           "attachment": null,
-          "all_files": false
+          "package": null,
+          "all_files": true
         },
         {
-          "name": "plotly-main",
-          "version": "2.11.1",
+          "name": "liberation-serif",
+          "version": "0.5.1",
           "src": {
-            "href": "plotly-main-2.11.1"
+            "href": "liberation-serif-0.5.1"
           },
           "meta": null,
-          "script": "plotly-latest.min.js",
-          "stylesheet": null,
+          "script": null,
+          "stylesheet": "css/liberation-serif.css",
           "head": null,
           "attachment": null,
-          "all_files": false
+          "package": null,
+          "all_files": true
+        },
+        {
+          "name": "liberation-mono",
+          "version": "0.5.1",
+          "src": {
+            "href": "liberation-mono-0.5.1"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "css/liberation-mono.css",
+          "head": null,
+          "attachment": null,
+          "package": null,
+          "all_files": true
         }
       ]
     }

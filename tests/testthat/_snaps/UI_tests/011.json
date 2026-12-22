@@ -6,541 +6,111 @@
     "tabs": "quality"
   },
   "output": {
-    "England_GO_places": {
-      "html": "<div class=\"small-box bg-blue\">\n  <div class=\"inner\">\n    <h3>87%<\/h3>\n    <p>Percentage of new places created in good and outstanding secondary schools in England<\/p>\n  <\/div>\n<\/div>",
+    "no_rating_line": {
+      "html": "<div class=\"govuk-warning-text\" id=\"no_rating_warning\">\n  <span class=\"govuk-warning-text__icon\" aria-hidden=\"true\">!<\/span>\n  <strong class=\"govuk-warning-text__text\">\n    New places with no rating: England = 5,705\n    <span class=\"govuk-visually-hidden\">Warning<\/span>\n  <\/strong>\n<\/div>",
       "deps": [
-
+        {
+          "name": "stylecss",
+          "version": "0.2.0.9000",
+          "src": {
+            "href": "shinyGovstyle/css"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "govuk-frontend-6.1.0.min.css",
+          "head": null,
+          "attachment": null,
+          "package": null,
+          "all_files": true
+        }
       ]
     },
-    "no_rating_line": "New places with no rating = 11,085",
     "quality_chart": {
       "x": {
-        "data": [
-          {
-            "orientation": "h",
-            "width": [
-              0.90000000000000013,
-              0.89999999999999991
-            ],
-            "base": [
-              0,
-              0
-            ],
-            "x": [
-              0.21524456749727325,
-              0.15935638455459908
-            ],
-            "y": [
-              2,
-              1
-            ],
-            "text": [
-              "Outstanding :  5131  places",
-              "Outstanding :  614265  places"
-            ],
-            "type": "bar",
-            "textposition": "none",
-            "marker": {
-              "autocolorscale": false,
-              "color": "rgba(8,81,156,1)",
-              "line": {
-                "width": 1.8897637795275593,
-                "color": "transparent"
-              }
-            },
-            "name": "Outstanding",
-            "legendgroup": "Outstanding",
-            "showlegend": true,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+        "html": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='svg_d85b8e7d6ab0b93c' viewBox='0 0 1296 576'>\n <defs id='svg_d85b8e7d6ab0b93c_defs'>\n  <clipPath id='svg_d85b8e7d6ab0b93c_c1'>\n   <rect x='0' y='0' width='1296' height='576'/>\n  <\/clipPath>\n  <clipPath id='svg_d85b8e7d6ab0b93c_c2'>\n   <rect x='46.21' y='48.07' width='619.42' height='467.57'/>\n  <\/clipPath>\n  <clipPath id='svg_d85b8e7d6ab0b93c_c3'>\n   <rect x='671.1' y='48.07' width='619.42' height='467.57'/>\n  <\/clipPath>\n  <clipPath id='svg_d85b8e7d6ab0b93c_c4'>\n   <rect x='46.21' y='5.48' width='619.42' height='21.3'/>\n  <\/clipPath>\n  <clipPath id='svg_d85b8e7d6ab0b93c_c5'>\n   <rect x='46.21' y='26.77' width='619.42' height='21.3'/>\n  <\/clipPath>\n  <clipPath id='svg_d85b8e7d6ab0b93c_c6'>\n   <rect x='671.1' y='5.48' width='619.42' height='21.3'/>\n  <\/clipPath>\n  <clipPath id='svg_d85b8e7d6ab0b93c_c7'>\n   <rect x='671.1' y='26.77' width='619.42' height='21.3'/>\n  <\/clipPath>\n <\/defs>\n <g id='svg_d85b8e7d6ab0b93c_rootg' class='ggiraph-svg-rootg'>\n  <g clip-path='url(#svg_d85b8e7d6ab0b93c_c1)'>\n   <rect x='0' y='0' width='1296' height='576' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>\n   <rect x='0' y='0' width='1296' height='576' fill='#FFFFFF' fill-opacity='1' stroke='none'/>\n  <\/g>\n  <g clip-path='url(#svg_d85b8e7d6ab0b93c_c2)'>\n   <polyline points='46.21,441.26 665.63,441.26' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='46.21,334.99 665.63,334.99' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='46.21,228.72 665.63,228.72' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='46.21,122.46 665.63,122.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='46.21,494.39 665.63,494.39' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='46.21,388.12 665.63,388.12' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='46.21,281.86 665.63,281.86' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='46.21,175.59 665.63,175.59' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='46.21,69.32 665.63,69.32' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='134.70,515.64 134.70,48.07' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='282.18,515.64 282.18,48.07' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='429.66,515.64 429.66,48.07' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='577.14,515.64 577.14,48.07' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e1' x='215.81' y='410.41' width='132.73' height='83.98' fill='#08519C' fill-opacity='1' stroke='none' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Outstanding :  765533  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e2' x='510.77' y='401.55' width='132.73' height='92.84' fill='#08519C' fill-opacity='1' stroke='none' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Outstanding :  846298  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e3' x='363.29' y='398.05' width='132.73' height='96.34' fill='#08519C' fill-opacity='1' stroke='none' title='Metric: Personal Development &amp;lt;br&amp;gt; Outstanding :  878180  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e4' x='68.33' y='426.58' width='132.73' height='67.8' fill='#08519C' fill-opacity='1' stroke='none' title='Metric: Quality of Education &amp;lt;br&amp;gt; Outstanding :  618082  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e5' x='215.81' y='107.02' width='132.73' height='303.38' fill='#3182BD' fill-opacity='1' stroke='none' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Good :  2765524  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e6' x='510.77' y='105.84' width='132.73' height='295.71' fill='#3182BD' fill-opacity='1' stroke='none' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Good :  2695537  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e7' x='363.29' y='91.73' width='132.73' height='306.32' fill='#3182BD' fill-opacity='1' stroke='none' title='Metric: Personal Development &amp;lt;br&amp;gt; Good :  2792286  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e8' x='68.33' y='119.15' width='132.73' height='307.44' fill='#3182BD' fill-opacity='1' stroke='none' title='Metric: Quality of Education &amp;lt;br&amp;gt; Good :  2802473  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e9' x='215.81' y='75.49' width='132.73' height='31.54' fill='#6BAED6' fill-opacity='1' stroke='none' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Requires Improvement :  287504  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e10' x='510.77' y='76.03' width='132.73' height='29.81' fill='#6BAED6' fill-opacity='1' stroke='none' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Requires Improvement :  271737  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e11' x='363.29' y='71.54' width='132.73' height='20.19' fill='#6BAED6' fill-opacity='1' stroke='none' title='Metric: Personal Development &amp;lt;br&amp;gt; Requires Improvement :  184029  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e12' x='68.33' y='74.26' width='132.73' height='44.88' fill='#6BAED6' fill-opacity='1' stroke='none' title='Metric: Quality of Education &amp;lt;br&amp;gt; Requires Improvement :  409150  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e13' x='215.81' y='69.32' width='132.73' height='6.16' fill='#9ECAE1' fill-opacity='1' stroke='none' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Inadequate :  56173  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e14' x='510.77' y='69.32' width='132.73' height='6.71' fill='#9ECAE1' fill-opacity='1' stroke='none' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Inadequate :  61162  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e15' x='363.29' y='69.32' width='132.73' height='2.22' fill='#9ECAE1' fill-opacity='1' stroke='none' title='Metric: Personal Development &amp;lt;br&amp;gt; Inadequate :  20239  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e16' x='68.33' y='69.32' width='132.73' height='4.94' fill='#9ECAE1' fill-opacity='1' stroke='none' title='Metric: Quality of Education &amp;lt;br&amp;gt; Inadequate :  45029  places'/>\n   <text id='svg_d85b8e7d6ab0b93c_e17' x='256.48' y='457.29' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Outstanding :  765533  places'>765,533<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e18' x='551.44' y='452.86' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Outstanding :  846298  places'>846,298<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e19' x='403.96' y='451.11' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Personal Development &amp;lt;br&amp;gt; Outstanding :  878180  places'>878,180<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e20' x='109' y='465.38' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Quality of Education &amp;lt;br&amp;gt; Outstanding :  618082  places'>618,082<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e21' x='250.55' y='263.61' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Good :  2765524  places'>2,765,524<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e22' x='545.51' y='258.59' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Good :  2695537  places'>2,695,537<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e23' x='398.03' y='249.78' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Personal Development &amp;lt;br&amp;gt; Good :  2792286  places'>2,792,286<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e24' x='103.07' y='277.76' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Quality of Education &amp;lt;br&amp;gt; Good :  2802473  places'>2,802,473<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e25' x='256.48' y='96.15' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Requires Improvement :  287504  places'>287,504<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e26' x='551.44' y='95.83' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Requires Improvement :  271737  places'>271,737<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e27' x='403.96' y='86.53' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Personal Development &amp;lt;br&amp;gt; Requires Improvement :  184029  places'>184,029<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e28' x='109' y='101.6' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Quality of Education &amp;lt;br&amp;gt; Requires Improvement :  409150  places'>409,150<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e29' x='260.44' y='77.3' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Inadequate :  56173  places'>56,173<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e30' x='555.4' y='77.57' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Inadequate :  61162  places'>61,162<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e31' x='407.92' y='75.33' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Personal Development &amp;lt;br&amp;gt; Inadequate :  20239  places'>20,239<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e32' x='112.96' y='76.69' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Quality of Education &amp;lt;br&amp;gt; Inadequate :  45029  places'>45,029<\/text>\n  <\/g>\n  <g clip-path='url(#svg_d85b8e7d6ab0b93c_c3)'>\n   <polyline points='671.10,441.26 1290.52,441.26' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='671.10,334.99 1290.52,334.99' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='671.10,228.72 1290.52,228.72' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='671.10,122.46 1290.52,122.46' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='671.10,494.39 1290.52,494.39' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='671.10,388.12 1290.52,388.12' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='671.10,281.86 1290.52,281.86' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='671.10,175.59 1290.52,175.59' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='671.10,69.32 1290.52,69.32' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='759.59,515.64 759.59,48.07' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='907.07,515.64 907.07,48.07' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='1054.55,515.64 1054.55,48.07' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='1202.03,515.64 1202.03,48.07' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e33' x='840.71' y='389.61' width='132.73' height='104.78' fill='#08519C' fill-opacity='1' stroke='none' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Outstanding :  20030  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e34' x='1135.67' y='380.81' width='132.73' height='113.58' fill='#08519C' fill-opacity='1' stroke='none' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Outstanding :  21711  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e35' x='988.19' y='377.69' width='132.73' height='116.7' fill='#08519C' fill-opacity='1' stroke='none' title='Metric: Personal Development &amp;lt;br&amp;gt; Outstanding :  22308  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e36' x='693.23' y='407.87' width='132.73' height='86.52' fill='#08519C' fill-opacity='1' stroke='none' title='Metric: Quality of Education &amp;lt;br&amp;gt; Outstanding :  16539  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e37' x='840.71' y='107.69' width='132.73' height='281.91' fill='#3182BD' fill-opacity='1' stroke='none' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Good :  53889  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e38' x='1135.67' y='98.53' width='132.73' height='282.28' fill='#3182BD' fill-opacity='1' stroke='none' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Good :  53959  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e39' x='988.19' y='94.21' width='132.73' height='283.48' fill='#3182BD' fill-opacity='1' stroke='none' title='Metric: Personal Development &amp;lt;br&amp;gt; Good :  54189  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e40' x='693.23' y='120.79' width='132.73' height='287.08' fill='#3182BD' fill-opacity='1' stroke='none' title='Metric: Quality of Education &amp;lt;br&amp;gt; Good :  54877  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e41' x='840.71' y='76.39' width='132.73' height='31.3' fill='#6BAED6' fill-opacity='1' stroke='none' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Requires Improvement :  5984  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e42' x='1135.67' y='75.32' width='132.73' height='23.21' fill='#6BAED6' fill-opacity='1' stroke='none' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Requires Improvement :  4437  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e43' x='988.19' y='72.69' width='132.73' height='21.52' fill='#6BAED6' fill-opacity='1' stroke='none' title='Metric: Personal Development &amp;lt;br&amp;gt; Requires Improvement :  4113  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e44' x='693.23' y='75.18' width='132.73' height='45.61' fill='#6BAED6' fill-opacity='1' stroke='none' title='Metric: Quality of Education &amp;lt;br&amp;gt; Requires Improvement :  8718  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e45' x='840.71' y='69.32' width='132.73' height='7.07' fill='#9ECAE1' fill-opacity='1' stroke='none' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Inadequate :  1351  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e46' x='1135.67' y='69.32' width='132.73' height='6' fill='#9ECAE1' fill-opacity='1' stroke='none' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Inadequate :  1147  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e47' x='988.19' y='69.32' width='132.73' height='3.37' fill='#9ECAE1' fill-opacity='1' stroke='none' title='Metric: Personal Development &amp;lt;br&amp;gt; Inadequate :  644  places'/>\n   <rect id='svg_d85b8e7d6ab0b93c_e48' x='693.23' y='69.32' width='132.73' height='5.86' fill='#9ECAE1' fill-opacity='1' stroke='none' title='Metric: Quality of Education &amp;lt;br&amp;gt; Inadequate :  1120  places'/>\n   <text id='svg_d85b8e7d6ab0b93c_e49' x='885.33' y='446.89' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Outstanding :  20030  places'>20,030<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e50' x='1180.82' y='442.49' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Outstanding :  21711  places'>21,711<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e51' x='1032.81' y='440.93' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Personal Development &amp;lt;br&amp;gt; Outstanding :  22308  places'>22,308<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e52' x='737.85' y='456.02' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Quality of Education &amp;lt;br&amp;gt; Outstanding :  16539  places'>16,539<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e53' x='885.33' y='253.54' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Good :  53889  places'>53,889<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e54' x='1180.29' y='244.57' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Good :  53959  places'>53,959<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e55' x='1032.81' y='240.84' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Personal Development &amp;lt;br&amp;gt; Good :  54189  places'>54,189<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e56' x='737.85' y='269.22' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Quality of Education &amp;lt;br&amp;gt; Good :  54877  places'>54,877<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e57' x='889.29' y='96.93' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Requires Improvement :  5984  places'>5,984<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e58' x='1184.24' y='91.82' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Requires Improvement :  4437  places'>4,437<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e59' x='1037.29' y='88.34' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Personal Development &amp;lt;br&amp;gt; Requires Improvement :  4113  places'>4,113<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e60' x='741.81' y='102.88' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Quality of Education &amp;lt;br&amp;gt; Requires Improvement :  8718  places'>8,718<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e61' x='889.29' y='77.75' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Behaviour and Attitudes &amp;lt;br&amp;gt; Inadequate :  1351  places'>1,351<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e62' x='1184.24' y='77.22' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Leadership and Management &amp;lt;br&amp;gt; Inadequate :  1147  places'>1,147<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e63' x='1042.69' y='75.9' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Personal Development &amp;lt;br&amp;gt; Inadequate :  644  places'>644<\/text>\n   <text id='svg_d85b8e7d6ab0b93c_e64' x='741.81' y='77.14' font-size='10.67pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Metric: Quality of Education &amp;lt;br&amp;gt; Inadequate :  1120  places'>1,120<\/text>\n  <\/g>\n  <g clip-path='url(#svg_d85b8e7d6ab0b93c_c4)'>\n   <text x='330.23' y='20.94' font-size='10.5pt' font-family='Liberation Sans' fill='#1A1A1A' fill-opacity='1'>England<\/text>\n  <\/g>\n  <g clip-path='url(#svg_d85b8e7d6ab0b93c_c5)'>\n   <text x='331.41' y='42.24' font-size='10.5pt' font-family='Liberation Sans' fill='#1A1A1A' fill-opacity='1'>Existing<\/text>\n  <\/g>\n  <g clip-path='url(#svg_d85b8e7d6ab0b93c_c6)'>\n   <text x='955.13' y='20.94' font-size='10.5pt' font-family='Liberation Sans' fill='#1A1A1A' fill-opacity='1'>England<\/text>\n  <\/g>\n  <g clip-path='url(#svg_d85b8e7d6ab0b93c_c7)'>\n   <text x='966.81' y='42.24' font-size='10.5pt' font-family='Liberation Sans' fill='#1A1A1A' fill-opacity='1'>New<\/text>\n  <\/g>\n  <g clip-path='url(#svg_d85b8e7d6ab0b93c_c1)'>\n   <text x='80.99' y='528.83' font-size='9pt' font-family='Liberation Sans' fill='#4D4D4D' fill-opacity='1'>Quality of Education<\/text>\n   <text x='218.79' y='528.83' font-size='9pt' font-family='Liberation Sans' fill='#4D4D4D' fill-opacity='1'>Behaviour and Attitudes<\/text>\n   <text x='368.95' y='528.83' font-size='9pt' font-family='Liberation Sans' fill='#4D4D4D' fill-opacity='1'>Personal Development<\/text>\n   <text x='499.07' y='528.83' font-size='9pt' font-family='Liberation Sans' fill='#4D4D4D' fill-opacity='1'>Leadership and Management<\/text>\n   <text x='705.89' y='528.83' font-size='9pt' font-family='Liberation Sans' fill='#4D4D4D' fill-opacity='1'>Quality of Education<\/text>\n   <text x='843.69' y='528.83' font-size='9pt' font-family='Liberation Sans' fill='#4D4D4D' fill-opacity='1'>Behaviour and Attitudes<\/text>\n   <text x='993.84' y='528.83' font-size='9pt' font-family='Liberation Sans' fill='#4D4D4D' fill-opacity='1'>Personal Development<\/text>\n   <text x='1123.97' y='528.83' font-size='9pt' font-family='Liberation Sans' fill='#4D4D4D' fill-opacity='1'>Leadership and Management<\/text>\n   <text x='21.05' y='499.2' font-size='10.5pt' font-family='Liberation Sans' fill='#4D4D4D' fill-opacity='1'>0%<\/text>\n   <text x='13.26' y='392.94' font-size='10.5pt' font-family='Liberation Sans' fill='#4D4D4D' fill-opacity='1'>25%<\/text>\n   <text x='13.26' y='286.67' font-size='10.5pt' font-family='Liberation Sans' fill='#4D4D4D' fill-opacity='1'>50%<\/text>\n   <text x='13.26' y='180.4' font-size='10.5pt' font-family='Liberation Sans' fill='#4D4D4D' fill-opacity='1'>75%<\/text>\n   <text x='5.48' y='74.14' font-size='10.5pt' font-family='Liberation Sans' fill='#4D4D4D' fill-opacity='1'>100%<\/text>\n   <rect x='454.68' y='548.47' width='15.86' height='15.86' fill='#08519C' fill-opacity='1' stroke='none'/>\n   <rect x='558.39' y='548.47' width='15.86' height='15.86' fill='#3182BD' fill-opacity='1' stroke='none'/>\n   <rect x='620.87' y='548.47' width='15.86' height='15.86' fill='#6BAED6' fill-opacity='1' stroke='none'/>\n   <rect x='790.66' y='548.47' width='15.86' height='15.86' fill='#9ECAE1' fill-opacity='1' stroke='none'/>\n   <text x='476.73' y='561.21' font-size='10.5pt' font-family='Liberation Sans'>Outstanding<\/text>\n   <text x='580.44' y='561.21' font-size='10.5pt' font-family='Liberation Sans'>Good<\/text>\n   <text x='642.92' y='561.21' font-size='10.5pt' font-family='Liberation Sans'>Requires Improvement<\/text>\n   <text x='812.72' y='561.21' font-size='10.5pt' font-family='Liberation Sans'>Inadequate<\/text>\n  <\/g>\n <\/g>\n<\/svg>",
+        "js": null,
+        "uid": "svg_d85b8e7d6ab0b93c",
+        "ratio": 2.25,
+        "settings": {
+          "tooltip": {
+            "css": ".tooltip_SVGID_ { background-color:white; color:black; padding: 5px; border: 1px solid #ccc; ; position:absolute;pointer-events:none;z-index:9999;}",
+            "placement": "doc",
+            "opacity": 0.9,
+            "offx": 10,
+            "offy": 10,
+            "use_cursor_pos": true,
+            "use_fill": false,
+            "use_stroke": false,
+            "delay_over": 200,
+            "delay_out": 500
           },
-          {
-            "orientation": "h",
-            "width": [
-              0.90000000000000013,
-              0.89999999999999991
-            ],
-            "base": [
-              0.21524456749727325,
-              0.15935638455459908
-            ],
-            "x": [
-              0.65479486534105213,
-              0.69724582855773087
-            ],
-            "y": [
-              2,
-              1
-            ],
-            "text": [
-              "Good :  15609  places",
-              "Good :  2687647  places"
-            ],
-            "type": "bar",
-            "textposition": "none",
-            "marker": {
-              "autocolorscale": false,
-              "color": "rgba(49,130,189,1)",
-              "line": {
-                "width": 1.8897637795275593,
-                "color": "transparent"
-              }
-            },
-            "name": "Good",
-            "legendgroup": "Good",
-            "showlegend": true,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+          "hover": {
+            "css": ".hover_data_SVGID_ { fill-opacity:0.7;cursor:pointer; }",
+            "reactive": true,
+            "nearest_distance": null,
+            "linked": false
           },
-          {
-            "orientation": "h",
-            "width": [
-              0.90000000000000013,
-              0.89999999999999991
-            ],
-            "base": [
-              0.87003943283832541,
-              0.85660221311232998
-            ],
-            "x": [
-              0.10583941605839409,
-              0.12044013197525483
-            ],
-            "y": [
-              2,
-              1
-            ],
-            "text": [
-              "Requires Improvement :  2523  places",
-              "Requires Improvement :  464256  places"
-            ],
-            "type": "bar",
-            "textposition": "none",
-            "marker": {
-              "autocolorscale": false,
-              "color": "rgba(107,174,214,1)",
-              "line": {
-                "width": 1.8897637795275593,
-                "color": "transparent"
-              }
-            },
-            "name": "Requires Improvement",
-            "legendgroup": "Requires Improvement",
-            "showlegend": true,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+          "hover_inv": {
+            "css": ""
           },
-          {
-            "orientation": "h",
-            "width": [
-              0.90000000000000013,
-              0.89999999999999991
-            ],
-            "base": [
-              0.9758788488967195,
-              0.97704234508758481
-            ],
-            "x": [
-              0.024121151103280503,
-              0.022957654912415193
-            ],
-            "y": [
-              2,
-              1
-            ],
-            "text": [
-              "Inadequate :  575  places",
-              "Inadequate :  88494  places"
-            ],
-            "type": "bar",
-            "textposition": "none",
-            "marker": {
-              "autocolorscale": false,
-              "color": "rgba(158,202,225,1)",
-              "line": {
-                "width": 1.8897637795275593,
-                "color": "transparent"
-              }
-            },
-            "name": "Inadequate",
-            "legendgroup": "Inadequate",
-            "showlegend": true,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+          "hover_key": {
+            "css": ".hover_key_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_key_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_key_SVGID_ { fill:orange;stroke:black; }\nline.hover_key_SVGID_, polyline.hover_key_SVGID_ { fill:none;stroke:orange; }\nrect.hover_key_SVGID_, polygon.hover_key_SVGID_, path.hover_key_SVGID_ { fill:orange;stroke:none; }\nimage.hover_key_SVGID_ { stroke:orange; }",
+            "reactive": true
           },
-          {
-            "x": [
-              0.10762228374863662,
-              0.079678192277299539
-            ],
-            "y": [
-              2,
-              1
-            ],
-            "text": [
-              "5,131",
-              "614,265"
-            ],
-            "hovertext": [
-              "Outstanding :  5131  places",
-              "Outstanding :  614265  places"
-            ],
-            "textfont": {
-              "size": 15.118110236220474,
-              "color": "rgba(255,255,255,1)"
-            },
-            "type": "scatter",
-            "mode": "text",
-            "hoveron": "points",
-            "name": "Outstanding",
-            "legendgroup": "Outstanding",
-            "showlegend": false,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+          "hover_theme": {
+            "css": ".hover_theme_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_theme_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_theme_SVGID_ { fill:orange;stroke:black; }\nline.hover_theme_SVGID_, polyline.hover_theme_SVGID_ { fill:none;stroke:orange; }\nrect.hover_theme_SVGID_, polygon.hover_theme_SVGID_, path.hover_theme_SVGID_ { fill:orange;stroke:none; }\nimage.hover_theme_SVGID_ { stroke:orange; }",
+            "reactive": true
           },
-          {
-            "x": [
-              0.54264200016779929,
-              0.50797929883346449
-            ],
-            "y": [
-              2,
-              1
-            ],
-            "text": [
-              "15,609",
-              "2,687,647"
-            ],
-            "hovertext": [
-              "Good :  15609  places",
-              "Good :  2687647  places"
-            ],
-            "textfont": {
-              "size": 15.118110236220474,
-              "color": "rgba(255,255,255,1)"
-            },
-            "type": "scatter",
-            "mode": "text",
-            "hoveron": "points",
-            "name": "Good",
-            "legendgroup": "Good",
-            "showlegend": false,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
-          },
-          {
-            "x": [
-              0.9229591408675224,
-              0.91682227909995739
-            ],
-            "y": [
-              2,
-              1
-            ],
-            "text": [
-              "2,523",
-              "464,256"
-            ],
-            "hovertext": [
-              "Requires Improvement :  2523  places",
-              "Requires Improvement :  464256  places"
-            ],
-            "textfont": {
-              "size": 15.118110236220474,
-              "color": "rgba(255,255,255,1)"
-            },
-            "type": "scatter",
-            "mode": "text",
-            "hoveron": "points",
-            "name": "Requires Improvement",
-            "legendgroup": "Requires Improvement",
-            "showlegend": false,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
-          },
-          {
-            "x": [
-              0.98793942444835969,
-              0.98852117254379235
-            ],
-            "y": [
-              2,
-              1
-            ],
-            "text": [
-              null,
-              null
-            ],
-            "hovertext": [
-              "Inadequate :  575  places",
-              "Inadequate :  88494  places"
-            ],
-            "textfont": {
-              "size": 15.118110236220474,
-              "color": "rgba(255,255,255,1)"
-            },
-            "type": "scatter",
-            "mode": "text",
-            "hoveron": "points",
-            "name": "Inadequate",
-            "legendgroup": "Inadequate",
-            "showlegend": false,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
-          }
-        ],
-        "layout": {
-          "margin": {
-            "t": 52.30828836308288,
-            "r": 7.3059360730593621,
-            "b": 28.271758682717589,
-            "l": 70.46907430469075
-          },
-          "font": {
-            "color": "rgba(0,0,0,1)",
-            "family": "Arial",
-            "size": 18.596928185969279
-          },
-          "xaxis": {
-            "domain": [
-              0,
-              1
-            ],
-            "automargin": true,
-            "type": "linear",
-            "autorange": false,
-            "range": [
-              -0.050000000000000003,
-              1.05
-            ],
-            "tickmode": "array",
-            "ticktext": [
-              "0%",
-              "25%",
-              "50%",
-              "75%",
-              "100%"
-            ],
-            "tickvals": [
-              0,
-              0.25,
-              0.5,
-              0.75,
-              1
-            ],
-            "categoryorder": "array",
-            "categoryarray": [
-              "0%",
-              "25%",
-              "50%",
-              "75%",
-              "100%"
-            ],
-            "nticks": null,
-            "ticks": "",
-            "tickcolor": null,
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0,
-            "showticklabels": true,
-            "tickfont": {
-              "color": "rgba(77,77,77,1)",
-              "family": "Arial",
-              "size": 14.877542548775427
-            },
-            "tickangle": 0,
-            "showline": false,
-            "linecolor": null,
-            "linewidth": 0,
-            "showgrid": true,
-            "gridcolor": "rgba(235,235,235,1)",
-            "gridwidth": 0.66417600664176002,
-            "zeroline": false,
-            "anchor": "y",
-            "title": "",
-            "hoverformat": ".2f"
-          },
-          "yaxis": {
-            "domain": [
-              0,
-              1
-            ],
-            "automargin": true,
-            "type": "linear",
-            "autorange": false,
-            "range": [
-              0.40000000000000002,
-              2.6000000000000001
-            ],
-            "tickmode": "array",
-            "ticktext": [
-              "Existing",
-              "New"
-            ],
-            "tickvals": [
-              1,
-              2
-            ],
-            "categoryorder": "array",
-            "categoryarray": [
-              "Existing",
-              "New"
-            ],
-            "nticks": null,
-            "ticks": "",
-            "tickcolor": null,
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0,
-            "showticklabels": true,
-            "tickfont": {
-              "color": "rgba(77,77,77,1)",
-              "family": "Arial",
-              "size": 14.877542548775427
-            },
-            "tickangle": 0,
-            "showline": false,
-            "linecolor": null,
-            "linewidth": 0,
-            "showgrid": true,
-            "gridcolor": "rgba(235,235,235,1)",
-            "gridwidth": 0.66417600664176002,
-            "zeroline": false,
-            "anchor": "x",
-            "title": "",
-            "hoverformat": ".2f"
-          },
-          "shapes": [
-            {
-              "type": "rect",
-              "fillcolor": null,
-              "line": {
-                "color": null,
-                "width": 0,
-                "linetype": [
+          "select": {
+            "css": ".select_data_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_data_SVGID_ { stroke:none;fill:red; }\ncircle.select_data_SVGID_ { fill:red;stroke:black; }\nline.select_data_SVGID_, polyline.select_data_SVGID_ { fill:none;stroke:red; }\nrect.select_data_SVGID_, polygon.select_data_SVGID_, path.select_data_SVGID_ { fill:red;stroke:none; }\nimage.select_data_SVGID_ { stroke:red; }",
+            "type": "none",
+            "only_shiny": true,
+            "selected": [
 
-                ]
-              },
-              "yref": "paper",
-              "xref": "paper",
-              "x0": 0,
-              "x1": 1,
-              "y0": 0,
-              "y1": 1
-            },
-            {
-              "type": "rect",
-              "fillcolor": null,
-              "line": {
-                "color": null,
-                "width": 0,
-                "linetype": [
+            ],
+            "linked": false
+          },
+          "select_inv": {
+            "css": ""
+          },
+          "select_key": {
+            "css": ".select_key_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_key_SVGID_ { stroke:none;fill:red; }\ncircle.select_key_SVGID_ { fill:red;stroke:black; }\nline.select_key_SVGID_, polyline.select_key_SVGID_ { fill:none;stroke:red; }\nrect.select_key_SVGID_, polygon.select_key_SVGID_, path.select_key_SVGID_ { fill:red;stroke:none; }\nimage.select_key_SVGID_ { stroke:red; }",
+            "type": "single",
+            "only_shiny": true,
+            "selected": [
 
-                ]
-              },
-              "yref": "paper",
-              "xref": "paper",
-              "x0": 0,
-              "x1": 1,
-              "y0": 0,
-              "y1": 38.256537982565391,
-              "yanchor": 1,
-              "ysizemode": "pixel"
-            }
-          ],
-          "annotations": [
-            {
-              "text": "England",
-              "x": 0.5,
-              "y": 1,
-              "showarrow": false,
-              "ax": 0,
-              "ay": 0,
-              "font": {
-                "color": "rgba(26,26,26,1)",
-                "family": "Arial",
-                "size": 26.567040265670396
-              },
-              "xref": "paper",
-              "yref": "paper",
-              "textangle": 0,
-              "xanchor": "center",
-              "yanchor": "bottom"
-            }
-          ],
-          "showlegend": true,
-          "legend": {
-            "bgcolor": null,
-            "bordercolor": null,
-            "borderwidth": 0,
-            "font": {
-              "color": "rgba(0,0,0,1)",
-              "family": "Arial",
-              "size": 14
-            },
-            "title": "",
-            "orientation": "h",
-            "y": -0.10000000000000001,
-            "x": 0.20000000000000001
+            ]
           },
-          "hovermode": "closest",
-          "barmode": "relative",
-          "title": {
-            "text": "Chart showing the quality of new and existing school places and estimated additional places, by Local Authority compared to England",
-            "font": {
-              "color": "#ffffff"
-            }
+          "select_theme": {
+            "css": ".select_theme_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_theme_SVGID_ { stroke:none;fill:red; }\ncircle.select_theme_SVGID_ { fill:red;stroke:black; }\nline.select_theme_SVGID_, polyline.select_theme_SVGID_ { fill:none;stroke:red; }\nrect.select_theme_SVGID_, polygon.select_theme_SVGID_, path.select_theme_SVGID_ { fill:red;stroke:none; }\nimage.select_theme_SVGID_ { stroke:red; }",
+            "type": "single",
+            "only_shiny": true,
+            "selected": [
+
+            ]
+          },
+          "zoom": {
+            "min": 1,
+            "max": 1,
+            "duration": 300,
+            "default_on": false
+          },
+          "toolbar": {
+            "position": "topright",
+            "pngname": "diagram",
+            "tooltips": null,
+            "fixed": false,
+            "hidden": [
+
+            ],
+            "delay_over": 200,
+            "delay_out": 500
+          },
+          "sizing": {
+            "rescale": true,
+            "width": 1
           }
-        },
-        "config": {
-          "doubleClick": "reset",
-          "modeBarButtonsToAdd": [
-            "hoverclosest",
-            "hovercompare"
-          ],
-          "showSendToCloud": false,
-          "displayModeBar": false
-        },
-        "source": "A",
-        "highlight": {
-          "on": "plotly_click",
-          "persistent": false,
-          "dynamic": false,
-          "selectize": false,
-          "opacityDim": 0.20000000000000001,
-          "selected": {
-            "opacity": 1
-          },
-          "debounce": 0
-        },
-        "shinyEvents": [
-          "plotly_hover",
-          "plotly_click",
-          "plotly_selected",
-          "plotly_relayout",
-          "plotly_brushed",
-          "plotly_brushing",
-          "plotly_clickannotation",
-          "plotly_doubleclick",
-          "plotly_deselect",
-          "plotly_afterplot",
-          "plotly_sunburstclick"
-        ],
-        "base_url": "https://plot.ly"
+        }
       },
       "evals": [
 
@@ -550,82 +120,46 @@
       ],
       "deps": [
         {
-          "name": "setprototypeof",
-          "version": "0.1",
+          "name": "liberation-sans",
+          "version": "0.5.1",
           "src": {
-            "href": "setprototypeof-0.1"
-          },
-          "meta": null,
-          "script": "setprototypeof.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "typedarray",
-          "version": "0.1",
-          "src": {
-            "href": "typedarray-0.1"
-          },
-          "meta": null,
-          "script": "typedarray.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "jquery",
-          "version": "3.5.1",
-          "src": {
-            "href": "jquery-3.5.1"
-          },
-          "meta": null,
-          "script": "jquery.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "crosstalk",
-          "version": "1.2.1",
-          "src": {
-            "href": "crosstalk-1.2.1"
-          },
-          "meta": null,
-          "script": "js/crosstalk.min.js",
-          "stylesheet": "css/crosstalk.min.css",
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "plotly-htmlwidgets-css",
-          "version": "2.11.1",
-          "src": {
-            "href": "plotly-htmlwidgets-css-2.11.1"
+            "href": "liberation-sans-0.5.1"
           },
           "meta": null,
           "script": null,
-          "stylesheet": "plotly-htmlwidgets.css",
+          "stylesheet": "css/liberation-sans.css",
           "head": null,
           "attachment": null,
-          "all_files": false
+          "package": null,
+          "all_files": true
         },
         {
-          "name": "plotly-main",
-          "version": "2.11.1",
+          "name": "liberation-serif",
+          "version": "0.5.1",
           "src": {
-            "href": "plotly-main-2.11.1"
+            "href": "liberation-serif-0.5.1"
           },
           "meta": null,
-          "script": "plotly-latest.min.js",
-          "stylesheet": null,
+          "script": null,
+          "stylesheet": "css/liberation-serif.css",
           "head": null,
           "attachment": null,
-          "all_files": false
+          "package": null,
+          "all_files": true
+        },
+        {
+          "name": "liberation-mono",
+          "version": "0.5.1",
+          "src": {
+            "href": "liberation-mono-0.5.1"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "css/liberation-mono.css",
+          "head": null,
+          "attachment": null,
+          "package": null,
+          "all_files": true
         }
       ]
     }

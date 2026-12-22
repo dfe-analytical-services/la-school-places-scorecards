@@ -8,536 +8,90 @@
   "output": {
     "preference_p": {
       "x": {
-        "data": [
-          {
-            "orientation": "h",
-            "width": [
-              0.89999999999999991,
-              0.90000000000000013
-            ],
-            "base": [
-              0,
-              0
-            ],
-            "x": [
-              0.82900000000000007,
-              0.83499999999999996
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "First :  82.9 %",
-              "First :  83.5 %"
-            ],
-            "type": "bar",
-            "textposition": "none",
-            "marker": {
-              "autocolorscale": false,
-              "color": "rgba(8,81,156,1)",
-              "line": {
-                "width": 1.8897637795275593,
-                "color": "transparent"
-              }
-            },
-            "name": "First",
-            "legendgroup": "First",
-            "showlegend": true,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+        "html": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='svg_3c1e129c74769c74' viewBox='0 0 1296 576'>\n <defs id='svg_3c1e129c74769c74_defs'>\n  <clipPath id='svg_3c1e129c74769c74_c1'>\n   <rect x='0' y='0' width='1296' height='576'/>\n  <\/clipPath>\n  <clipPath id='svg_3c1e129c74769c74_c2'>\n   <rect x='110.59' y='47.6' width='1179.93' height='406.6'/>\n  <\/clipPath>\n  <clipPath id='svg_3c1e129c74769c74_c3'>\n   <rect x='110.59' y='5.48' width='1179.93' height='42.12'/>\n  <\/clipPath>\n <\/defs>\n <g id='svg_3c1e129c74769c74_rootg' class='ggiraph-svg-rootg'>\n  <g clip-path='url(#svg_3c1e129c74769c74_c1)'>\n   <rect x='0' y='0' width='1296' height='576' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>\n   <rect x='0' y='0' width='1296' height='576' fill='#FFFFFF' fill-opacity='1' stroke='none'/>\n  <\/g>\n  <g clip-path='url(#svg_3c1e129c74769c74_c2)'>\n   <polyline points='298.30,454.21 298.30,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='566.47,454.21 566.47,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='834.64,454.21 834.64,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='1102.80,454.21 1102.80,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='110.59,343.32 1290.52,343.32' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='110.59,158.50 1290.52,158.50' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='164.22,454.21 164.22,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='432.39,454.21 432.39,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='700.55,454.21 700.55,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='968.72,454.21 968.72,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='1236.89,454.21 1236.89,47.60' fill='none' stroke='#EBEBEB' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <rect id='svg_3c1e129c74769c74_e1' x='164.22' y='260.15' width='895.68' height='166.34' fill='#08519C' fill-opacity='1' stroke='none' title='First :  83.5 %' data-id='2025 England First'/>\n   <rect id='svg_3c1e129c74769c74_e2' x='1182.18' y='260.15' width='54.71' height='166.34' fill='#9ECAE1' fill-opacity='1' stroke='none' title='Other :  5.1 %' data-id='2025 England Other'/>\n   <rect id='svg_3c1e129c74769c74_e3' x='1059.9' y='260.15' width='93.32' height='166.34' fill='#3182BD' fill-opacity='1' stroke='none' title='Second :  8.7 %' data-id='2025 England Second'/>\n   <rect id='svg_3c1e129c74769c74_e4' x='1153.22' y='260.15' width='28.96' height='166.34' fill='#6BAED6' fill-opacity='1' stroke='none' title='Third :  2.7 %' data-id='2025 England Third'/>\n   <rect id='svg_3c1e129c74769c74_e5' x='164.22' y='75.33' width='896.75' height='166.34' fill='#08519C' fill-opacity='1' stroke='none' title='First :  83.6 %' data-id='2026 England First'/>\n   <rect id='svg_3c1e129c74769c74_e6' x='1183.25' y='75.33' width='53.63' height='166.34' fill='#9ECAE1' fill-opacity='1' stroke='none' title='Other :  5 %' data-id='2026 England Other'/>\n   <rect id='svg_3c1e129c74769c74_e7' x='1060.97' y='75.33' width='92.25' height='166.34' fill='#3182BD' fill-opacity='1' stroke='none' title='Second :  8.6 %' data-id='2026 England Second'/>\n   <rect id='svg_3c1e129c74769c74_e8' x='1153.22' y='75.33' width='30.03' height='166.34' fill='#6BAED6' fill-opacity='1' stroke='none' title='Third :  2.8 %' data-id='2026 England Third'/>\n   <text id='svg_3c1e129c74769c74_e9' x='579.81' y='351.15' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='First :  83.5 %'>83.5%<\/text>\n   <text id='svg_3c1e129c74769c74_e10' x='1183.61' y='351.15' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Other :  5.1 %'>5.1%<\/text>\n   <text id='svg_3c1e129c74769c74_e11' x='1080.63' y='351.15' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Second :  8.7 %'>8.7%<\/text>\n   <text id='svg_3c1e129c74769c74_e12' x='580.34' y='166.33' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='First :  83.6 %'>83.6%<\/text>\n   <text id='svg_3c1e129c74769c74_e13' x='1193.63' y='166.33' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Other :  5 %'>5%<\/text>\n   <text id='svg_3c1e129c74769c74_e14' x='1081.17' y='166.33' font-size='17.07pt' font-family='Liberation Sans' fill='#FFFFFF' fill-opacity='1' title='Second :  8.6 %'>8.6%<\/text>\n  <\/g>\n  <g clip-path='url(#svg_3c1e129c74769c74_c3)'>\n   <text x='634.49' y='39.43' font-size='27pt' font-family='Arial' fill='#1A1A1A' fill-opacity='1'>England<\/text>\n  <\/g>\n  <g clip-path='url(#svg_3c1e129c74769c74_c1)'>\n   <text x='143.41' y='479.76' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>0%<\/text>\n   <text x='403.56' y='479.76' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>25%<\/text>\n   <text x='671.73' y='479.76' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>50%<\/text>\n   <text x='939.9' y='479.76' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>75%<\/text>\n   <text x='1200.05' y='479.76' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>100%<\/text>\n   <text x='41.58' y='353.63' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>2025<\/text>\n   <text x='41.58' y='168.81' font-size='21.6pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>2026<\/text>\n   <rect x='501.87' y='539.07' width='15.86' height='25.27' fill='#08519C' fill-opacity='1' stroke='none'/>\n   <rect x='586.08' y='539.07' width='15.86' height='25.27' fill='#3182BD' fill-opacity='1' stroke='none'/>\n   <rect x='712.01' y='539.07' width='15.86' height='25.27' fill='#6BAED6' fill-opacity='1' stroke='none'/>\n   <rect x='805.87' y='539.07' width='15.86' height='25.27' fill='#9ECAE1' fill-opacity='1' stroke='none'/>\n   <text x='523.92' y='562.01' font-size='21.6pt' font-family='Arial'>First<\/text>\n   <text x='608.14' y='562.01' font-size='21.6pt' font-family='Arial'>Second<\/text>\n   <text x='734.06' y='562.01' font-size='21.6pt' font-family='Arial'>Third<\/text>\n   <text x='827.92' y='562.01' font-size='21.6pt' font-family='Arial'>Other<\/text>\n  <\/g>\n <\/g>\n<\/svg>",
+        "js": null,
+        "uid": "svg_3c1e129c74769c74",
+        "ratio": 2.25,
+        "settings": {
+          "tooltip": {
+            "css": ".tooltip_SVGID_ { background-color:white; color:black; padding: 5px; border: 1px solid #ccc; ; position:absolute;pointer-events:none;z-index:9999;}",
+            "placement": "doc",
+            "opacity": 0.9,
+            "offx": 10,
+            "offy": 10,
+            "use_cursor_pos": true,
+            "use_fill": false,
+            "use_stroke": false,
+            "delay_over": 200,
+            "delay_out": 500
           },
-          {
-            "orientation": "h",
-            "width": [
-              0.89999999999999991,
-              0.90000000000000013
-            ],
-            "base": [
-              0.82900000000000007,
-              0.83499999999999996
-            ],
-            "x": [
-              0.087999999999999967,
-              0.087000000000000077
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "Second :  8.8 %",
-              "Second :  8.7 %"
-            ],
-            "type": "bar",
-            "textposition": "none",
-            "marker": {
-              "autocolorscale": false,
-              "color": "rgba(49,130,189,1)",
-              "line": {
-                "width": 1.8897637795275593,
-                "color": "transparent"
-              }
-            },
-            "name": "Second",
-            "legendgroup": "Second",
-            "showlegend": true,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+          "hover": {
+            "css": ".hover_data_SVGID_ { fill-opacity:0.7;cursor:pointer; }",
+            "reactive": true,
+            "nearest_distance": null,
+            "linked": false
           },
-          {
-            "orientation": "h",
-            "width": [
-              0.89999999999999991,
-              0.90000000000000013
-            ],
-            "base": [
-              0.91700000000000004,
-              0.92200000000000004
-            ],
-            "x": [
-              0.029000000000000026,
-              0.027000000000000024
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "Third :  2.9 %",
-              "Third :  2.7 %"
-            ],
-            "type": "bar",
-            "textposition": "none",
-            "marker": {
-              "autocolorscale": false,
-              "color": "rgba(107,174,214,1)",
-              "line": {
-                "width": 1.8897637795275593,
-                "color": "transparent"
-              }
-            },
-            "name": "Third",
-            "legendgroup": "Third",
-            "showlegend": true,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+          "hover_inv": {
+            "css": ""
           },
-          {
-            "orientation": "h",
-            "width": [
-              0.89999999999999991,
-              0.90000000000000013
-            ],
-            "base": [
-              0.94600000000000006,
-              0.94900000000000007
-            ],
-            "x": [
-              0.053999999999999937,
-              0.050999999999999934
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "Other :  5.4 %",
-              "Other :  5.1 %"
-            ],
-            "type": "bar",
-            "textposition": "none",
-            "marker": {
-              "autocolorscale": false,
-              "color": "rgba(158,202,225,1)",
-              "line": {
-                "width": 1.8897637795275593,
-                "color": "transparent"
-              }
-            },
-            "name": "Other",
-            "legendgroup": "Other",
-            "showlegend": true,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+          "hover_key": {
+            "css": ".hover_key_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_key_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_key_SVGID_ { fill:orange;stroke:black; }\nline.hover_key_SVGID_, polyline.hover_key_SVGID_ { fill:none;stroke:orange; }\nrect.hover_key_SVGID_, polygon.hover_key_SVGID_, path.hover_key_SVGID_ { fill:orange;stroke:none; }\nimage.hover_key_SVGID_ { stroke:orange; }",
+            "reactive": true
           },
-          {
-            "x": [
-              0.41450000000000004,
-              0.41749999999999998
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "82.9%",
-              "83.5%"
-            ],
-            "hovertext": [
-              "First :  82.9 %",
-              "First :  83.5 %"
-            ],
-            "textfont": {
-              "size": 15.118110236220474,
-              "color": "rgba(255,255,255,1)"
-            },
-            "type": "scatter",
-            "mode": "text",
-            "hoveron": "points",
-            "name": "First",
-            "legendgroup": "First",
-            "showlegend": false,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
+          "hover_theme": {
+            "css": ".hover_theme_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_theme_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_theme_SVGID_ { fill:orange;stroke:black; }\nline.hover_theme_SVGID_, polyline.hover_theme_SVGID_ { fill:none;stroke:orange; }\nrect.hover_theme_SVGID_, polygon.hover_theme_SVGID_, path.hover_theme_SVGID_ { fill:orange;stroke:none; }\nimage.hover_theme_SVGID_ { stroke:orange; }",
+            "reactive": true
           },
-          {
-            "x": [
-              0.873,
-              0.87850000000000006
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "8.8%",
-              "8.7%"
-            ],
-            "hovertext": [
-              "Second :  8.8 %",
-              "Second :  8.7 %"
-            ],
-            "textfont": {
-              "size": 15.118110236220474,
-              "color": "rgba(255,255,255,1)"
-            },
-            "type": "scatter",
-            "mode": "text",
-            "hoveron": "points",
-            "name": "Second",
-            "legendgroup": "Second",
-            "showlegend": false,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
-          },
-          {
-            "x": [
-              0.93149999999999999,
-              0.9355
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              null,
-              null
-            ],
-            "hovertext": [
-              "Third :  2.9 %",
-              "Third :  2.7 %"
-            ],
-            "textfont": {
-              "size": 15.118110236220474,
-              "color": "rgba(255,255,255,1)"
-            },
-            "type": "scatter",
-            "mode": "text",
-            "hoveron": "points",
-            "name": "Third",
-            "legendgroup": "Third",
-            "showlegend": false,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
-          },
-          {
-            "x": [
-              0.97300000000000009,
-              0.97450000000000003
-            ],
-            "y": [
-              1,
-              2
-            ],
-            "text": [
-              "5.4%",
-              "5.1%"
-            ],
-            "hovertext": [
-              "Other :  5.4 %",
-              "Other :  5.1 %"
-            ],
-            "textfont": {
-              "size": 15.118110236220474,
-              "color": "rgba(255,255,255,1)"
-            },
-            "type": "scatter",
-            "mode": "text",
-            "hoveron": "points",
-            "name": "Other",
-            "legendgroup": "Other",
-            "showlegend": false,
-            "xaxis": "x",
-            "yaxis": "y",
-            "hoverinfo": "text",
-            "frame": null
-          }
-        ],
-        "layout": {
-          "margin": {
-            "t": 52.30828836308288,
-            "r": 7.3059360730593621,
-            "b": 28.271758682717589,
-            "l": 40.713989207139896
-          },
-          "font": {
-            "color": "rgba(0,0,0,1)",
-            "family": "Arial",
-            "size": 18.596928185969279
-          },
-          "xaxis": {
-            "domain": [
-              0,
-              1
-            ],
-            "automargin": true,
-            "type": "linear",
-            "autorange": false,
-            "range": [
-              -0.050000000000000003,
-              1.05
-            ],
-            "tickmode": "array",
-            "ticktext": [
-              "0%",
-              "25%",
-              "50%",
-              "75%",
-              "100%"
-            ],
-            "tickvals": [
-              0,
-              0.25,
-              0.5,
-              0.75,
-              1
-            ],
-            "categoryorder": "array",
-            "categoryarray": [
-              "0%",
-              "25%",
-              "50%",
-              "75%",
-              "100%"
-            ],
-            "nticks": null,
-            "ticks": "",
-            "tickcolor": null,
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0,
-            "showticklabels": true,
-            "tickfont": {
-              "color": "rgba(77,77,77,1)",
-              "family": "Arial",
-              "size": 14.877542548775427
-            },
-            "tickangle": 0,
-            "showline": false,
-            "linecolor": null,
-            "linewidth": 0,
-            "showgrid": true,
-            "gridcolor": "rgba(235,235,235,1)",
-            "gridwidth": 0.66417600664176002,
-            "zeroline": false,
-            "anchor": "y",
-            "title": "",
-            "hoverformat": ".2f"
-          },
-          "yaxis": {
-            "domain": [
-              0,
-              1
-            ],
-            "automargin": true,
-            "type": "linear",
-            "autorange": false,
-            "range": [
-              0.40000000000000002,
-              2.6000000000000001
-            ],
-            "tickmode": "array",
-            "ticktext": [
-              "2024",
-              "2025"
-            ],
-            "tickvals": [
-              1,
-              2
-            ],
-            "categoryorder": "array",
-            "categoryarray": [
-              "2024",
-              "2025"
-            ],
-            "nticks": null,
-            "ticks": "",
-            "tickcolor": null,
-            "ticklen": 3.6529680365296811,
-            "tickwidth": 0,
-            "showticklabels": true,
-            "tickfont": {
-              "color": "rgba(77,77,77,1)",
-              "family": "Arial",
-              "size": 14.877542548775427
-            },
-            "tickangle": 0,
-            "showline": false,
-            "linecolor": null,
-            "linewidth": 0,
-            "showgrid": true,
-            "gridcolor": "rgba(235,235,235,1)",
-            "gridwidth": 0.66417600664176002,
-            "zeroline": false,
-            "anchor": "x",
-            "title": "",
-            "hoverformat": ".2f"
-          },
-          "shapes": [
-            {
-              "type": "rect",
-              "fillcolor": null,
-              "line": {
-                "color": null,
-                "width": 0,
-                "linetype": [
+          "select": {
+            "css": ".select_data_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_data_SVGID_ { stroke:none;fill:red; }\ncircle.select_data_SVGID_ { fill:red;stroke:black; }\nline.select_data_SVGID_, polyline.select_data_SVGID_ { fill:none;stroke:red; }\nrect.select_data_SVGID_, polygon.select_data_SVGID_, path.select_data_SVGID_ { fill:red;stroke:none; }\nimage.select_data_SVGID_ { stroke:red; }",
+            "type": "none",
+            "only_shiny": true,
+            "selected": [
 
-                ]
-              },
-              "yref": "paper",
-              "xref": "paper",
-              "x0": 0,
-              "x1": 1,
-              "y0": 0,
-              "y1": 1
-            },
-            {
-              "type": "rect",
-              "fillcolor": null,
-              "line": {
-                "color": null,
-                "width": 0,
-                "linetype": [
+            ],
+            "linked": false
+          },
+          "select_inv": {
+            "css": ""
+          },
+          "select_key": {
+            "css": ".select_key_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_key_SVGID_ { stroke:none;fill:red; }\ncircle.select_key_SVGID_ { fill:red;stroke:black; }\nline.select_key_SVGID_, polyline.select_key_SVGID_ { fill:none;stroke:red; }\nrect.select_key_SVGID_, polygon.select_key_SVGID_, path.select_key_SVGID_ { fill:red;stroke:none; }\nimage.select_key_SVGID_ { stroke:red; }",
+            "type": "single",
+            "only_shiny": true,
+            "selected": [
 
-                ]
-              },
-              "yref": "paper",
-              "xref": "paper",
-              "x0": 0,
-              "x1": 1,
-              "y0": 0,
-              "y1": 38.256537982565391,
-              "yanchor": 1,
-              "ysizemode": "pixel"
-            }
-          ],
-          "annotations": [
-            {
-              "text": "England",
-              "x": 0.5,
-              "y": 1,
-              "showarrow": false,
-              "ax": 0,
-              "ay": 0,
-              "font": {
-                "color": "rgba(26,26,26,1)",
-                "family": "Arial",
-                "size": 26.567040265670396
-              },
-              "xref": "paper",
-              "yref": "paper",
-              "textangle": 0,
-              "xanchor": "center",
-              "yanchor": "bottom"
-            }
-          ],
-          "showlegend": true,
-          "legend": {
-            "bgcolor": null,
-            "bordercolor": null,
-            "borderwidth": 0,
-            "font": {
-              "color": "rgba(0,0,0,1)",
-              "family": "Arial",
-              "size": 14
-            },
-            "title": "Preference",
-            "orientation": "h",
-            "y": -0.10000000000000001,
-            "x": 0.33000000000000002
+            ]
           },
-          "hovermode": "closest",
-          "barmode": "relative",
-          "uniformtext": {
-            "minsize": 12,
-            "mode": "hide"
+          "select_theme": {
+            "css": ".select_theme_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_theme_SVGID_ { stroke:none;fill:red; }\ncircle.select_theme_SVGID_ { fill:red;stroke:black; }\nline.select_theme_SVGID_, polyline.select_theme_SVGID_ { fill:none;stroke:red; }\nrect.select_theme_SVGID_, polygon.select_theme_SVGID_, path.select_theme_SVGID_ { fill:red;stroke:none; }\nimage.select_theme_SVGID_ { stroke:red; }",
+            "type": "single",
+            "only_shiny": true,
+            "selected": [
+
+            ]
           },
-          "title": {
-            "text": "Chart showing percentage of pupils recieving an offer from their  first, second, third or other place schools, by Local Authority  compared to England",
-            "font": {
-              "color": "#ffffff"
-            }
+          "zoom": {
+            "min": 1,
+            "max": 1,
+            "duration": 300,
+            "default_on": false
+          },
+          "toolbar": {
+            "position": "topright",
+            "pngname": "diagram",
+            "tooltips": null,
+            "fixed": false,
+            "hidden": [
+
+            ],
+            "delay_over": 200,
+            "delay_out": 500
+          },
+          "sizing": {
+            "rescale": true,
+            "width": 1
           }
-        },
-        "config": {
-          "doubleClick": "reset",
-          "modeBarButtonsToAdd": [
-            "hoverclosest",
-            "hovercompare"
-          ],
-          "showSendToCloud": false,
-          "displayModeBar": false
-        },
-        "source": "A",
-        "highlight": {
-          "on": "plotly_click",
-          "persistent": false,
-          "dynamic": false,
-          "selectize": false,
-          "opacityDim": 0.20000000000000001,
-          "selected": {
-            "opacity": 1
-          },
-          "debounce": 0
-        },
-        "shinyEvents": [
-          "plotly_hover",
-          "plotly_click",
-          "plotly_selected",
-          "plotly_relayout",
-          "plotly_brushed",
-          "plotly_brushing",
-          "plotly_clickannotation",
-          "plotly_doubleclick",
-          "plotly_deselect",
-          "plotly_afterplot",
-          "plotly_sunburstclick"
-        ],
-        "base_url": "https://plot.ly"
+        }
       },
       "evals": [
 
@@ -547,82 +101,46 @@
       ],
       "deps": [
         {
-          "name": "setprototypeof",
-          "version": "0.1",
+          "name": "liberation-sans",
+          "version": "0.5.1",
           "src": {
-            "href": "setprototypeof-0.1"
-          },
-          "meta": null,
-          "script": "setprototypeof.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "typedarray",
-          "version": "0.1",
-          "src": {
-            "href": "typedarray-0.1"
-          },
-          "meta": null,
-          "script": "typedarray.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "jquery",
-          "version": "3.5.1",
-          "src": {
-            "href": "jquery-3.5.1"
-          },
-          "meta": null,
-          "script": "jquery.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "crosstalk",
-          "version": "1.2.1",
-          "src": {
-            "href": "crosstalk-1.2.1"
-          },
-          "meta": null,
-          "script": "js/crosstalk.min.js",
-          "stylesheet": "css/crosstalk.min.css",
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "plotly-htmlwidgets-css",
-          "version": "2.11.1",
-          "src": {
-            "href": "plotly-htmlwidgets-css-2.11.1"
+            "href": "liberation-sans-0.5.1"
           },
           "meta": null,
           "script": null,
-          "stylesheet": "plotly-htmlwidgets.css",
+          "stylesheet": "css/liberation-sans.css",
           "head": null,
           "attachment": null,
-          "all_files": false
+          "package": null,
+          "all_files": true
         },
         {
-          "name": "plotly-main",
-          "version": "2.11.1",
+          "name": "liberation-serif",
+          "version": "0.5.1",
           "src": {
-            "href": "plotly-main-2.11.1"
+            "href": "liberation-serif-0.5.1"
           },
           "meta": null,
-          "script": "plotly-latest.min.js",
-          "stylesheet": null,
+          "script": null,
+          "stylesheet": "css/liberation-serif.css",
           "head": null,
           "attachment": null,
-          "all_files": false
+          "package": null,
+          "all_files": true
+        },
+        {
+          "name": "liberation-mono",
+          "version": "0.5.1",
+          "src": {
+            "href": "liberation-mono-0.5.1"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "css/liberation-mono.css",
+          "head": null,
+          "attachment": null,
+          "package": null,
+          "all_files": true
         }
       ]
     }

@@ -8,208 +8,223 @@
   "output": {
     "data_description": "Data for secondary state-funded school places in Hertfordshire",
     "estimated_additional_places": {
-      "html": "<div class=\"small-box bg-blue\">\n  <div class=\"inner\">\n    <h3>450<\/h3>\n    <p>Estimated additional secondary places needed to meet demand in 2026/27<\/p>\n  <\/div>\n<\/div>",
+      "html": "<div class=\"card bslib-card bslib-mb-spacing html-fill-item html-fill-container bslib-value-box bg-primary\" data-bslib-card-init data-require-bs-caller=\"card() value_box()\" data-require-bs-version=\"5 5\">\n  <div class=\"card-body bslib-gap-spacing html-fill-item html-fill-container\" style=\"margin-top:auto;margin-bottom:auto;flex:1 1 auto;\">\n    <div class=\"value-box-area html-fill-item html-fill-container\">\n      <p class=\"value-box-title\">Estimated additional secondary places needed to meet demand in 2027/28<\/p>\n      <p class=\"value-box-value\">250<\/p>\n    <\/div>\n  <\/div>\n  <script data-bslib-card-init>bslib.Card.initializeAllCards();<\/script>\n<\/div>",
       "deps": [
-
+        {
+          "name": "htmltools-fill",
+          "version": "0.5.9",
+          "src": {
+            "href": "htmltools-fill-0.5.9"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "fill.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-js",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-js-0.11.0"
+          },
+          "meta": null,
+          "script": [
+            {
+              "src": "components.min.js"
+            },
+            {
+              "src": "web-components.min.js",
+              "type": "module"
+            }
+          ],
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-css",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-css-0.11.0"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "components.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-tag-require",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-tag-require-0.11.0"
+          },
+          "meta": null,
+          "script": "tag-require.js",
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        }
       ]
     },
     "estimated_spare_places": {
-      "html": "<div class=\"small-box bg-blue\">\n  <div class=\"inner\">\n    <h3>9.4%<\/h3>\n    <p>Estimated percentage of spare secondary places in 2026/27<\/p>\n  <\/div>\n<\/div>",
+      "html": "<div class=\"card bslib-card bslib-mb-spacing html-fill-item html-fill-container bslib-value-box bg-primary\" data-bslib-card-init data-require-bs-caller=\"card() value_box()\" data-require-bs-version=\"5 5\">\n  <div class=\"card-body bslib-gap-spacing html-fill-item html-fill-container\" style=\"margin-top:auto;margin-bottom:auto;flex:1 1 auto;\">\n    <div class=\"value-box-area html-fill-item html-fill-container\">\n      <p class=\"value-box-title\">Estimated percentage of spare secondary places in 2027/28<\/p>\n      <p class=\"value-box-value\">10.4%<\/p>\n    <\/div>\n  <\/div>\n  <script data-bslib-card-init>bslib.Card.initializeAllCards();<\/script>\n<\/div>",
       "deps": [
-
+        {
+          "name": "htmltools-fill",
+          "version": "0.5.9",
+          "src": {
+            "href": "htmltools-fill-0.5.9"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "fill.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-js",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-js-0.11.0"
+          },
+          "meta": null,
+          "script": [
+            {
+              "src": "components.min.js"
+            },
+            {
+              "src": "web-components.min.js",
+              "type": "module"
+            }
+          ],
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-css",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-css-0.11.0"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "components.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-tag-require",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-tag-require-0.11.0"
+          },
+          "meta": null,
+          "script": "tag-require.js",
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        }
       ]
     },
     "label_estimate_y1": "<p><b>One year ahead: +0.6%<\/b><\/p><p>Overestimate of pupil numbers, within the middle 25-75% of local authorities' forecast accuracy scores<\/p>",
-    "label_estimate_y3": "<p><b>Three years ahead: +2.1%<\/b><\/p><p>Overestimate of pupil numbers, within the middle 25-75% of local authorities' forecast accuracy scores<\/p>",
+    "label_estimate_y3": "<p><b>Three years ahead: +1.1%<\/b><\/p><p>Overestimate of pupil numbers, within the middle 25-75% of local authorities' forecast accuracy scores<\/p>",
     "places_chart": {
       "x": {
-        "layout": {
-          "margin": {
-            "b": 40,
-            "l": 60,
-            "t": 25,
-            "r": 10
+        "html": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' class='ggiraph-svg' role='graphics-document' id='svg_1c8e67e765ebdba2' viewBox='0 0 720 720'>\n <defs id='svg_1c8e67e765ebdba2_defs'>\n  <clipPath id='svg_1c8e67e765ebdba2_c1'>\n   <rect x='0' y='0' width='720' height='720'/>\n  <\/clipPath>\n  <clipPath id='svg_1c8e67e765ebdba2_c2'>\n   <rect x='59.35' y='85.03' width='655.17' height='535.97'/>\n  <\/clipPath>\n <\/defs>\n <g id='svg_1c8e67e765ebdba2_rootg' class='ggiraph-svg-rootg'>\n  <g clip-path='url(#svg_1c8e67e765ebdba2_c1)'>\n   <rect x='0' y='0' width='720' height='720' fill='#FFFFFF' fill-opacity='1' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.75' stroke-linejoin='round' stroke-linecap='round' class='ggiraph-svg-bg'/>\n   <rect x='0' y='0' width='720' height='720' fill='#FFFFFF' fill-opacity='1' stroke='none'/>\n  <\/g>\n  <g clip-path='url(#svg_1c8e67e765ebdba2_c2)'>\n   <rect x='59.35' y='85.03' width='655.17' height='535.97' fill='#FFFFFF' fill-opacity='1' stroke='none'/>\n   <polyline points='59.35,521.76 714.52,521.76' fill='none' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='59.35,371.99 714.52,371.99' fill='none' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='59.35,222.23 714.52,222.23' fill='none' stroke='#FFFFFF' stroke-opacity='1' stroke-width='0.53' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='59.35,596.64 714.52,596.64' fill='none' stroke='#CCCCCC' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='59.35,446.88 714.52,446.88' fill='none' stroke='#CCCCCC' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='59.35,297.11 714.52,297.11' fill='none' stroke='#CCCCCC' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='59.35,147.35 714.52,147.35' fill='none' stroke='#CCCCCC' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='386.93,621.01 386.93,85.03' fill='none' stroke='#FFFFFF' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <rect id='svg_1c8e67e765ebdba2_e1' x='186.74' y='109.39' width='109.2' height='487.25' fill='#08519C' fill-opacity='1' stroke='none' title='Total places created between May 2010 and May 2025&amp;lt;br/&amp;gt;Hertfordshire: 16,267' data-id='Hertfordshire_QuanIn'/>\n   <rect id='svg_1c8e67e765ebdba2_e2' x='477.93' y='589.16' width='109.2' height='7.49' fill='#6BAED6' fill-opacity='1' stroke='none' title='Estimated additional places still needed to meet demand in 2027/28&amp;lt;br/&amp;gt;Hertfordshire: 250' data-id='Hertfordshire_QuanRP'/>\n   <rect id='svg_1c8e67e765ebdba2_e3' x='332.34' y='586.76' width='109.2' height='9.88' fill='#3182BD' fill-opacity='1' stroke='none' title='New places planned for delivery between May 2025 and September 2027&amp;lt;br/&amp;gt;Hertfordshire: 330' data-id='Hertfordshire_QuanPP'/>\n   <text x='215.25' y='109.39' font-size='12.8pt' font-family='Liberation Sans'>16,267<\/text>\n   <text x='518.29' y='589.16' font-size='12.8pt' font-family='Liberation Sans'>250<\/text>\n   <text x='372.7' y='586.76' font-size='12.8pt' font-family='Liberation Sans'>330<\/text>\n  <\/g>\n  <g clip-path='url(#svg_1c8e67e765ebdba2_c1)'>\n   <text x='45.52' y='602.37' font-size='12pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>0<\/text>\n   <text x='14.38' y='452.61' font-size='12pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>5,000<\/text>\n   <text x='5.48' y='302.84' font-size='12pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>10,000<\/text>\n   <text x='5.48' y='153.07' font-size='12pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>15,000<\/text>\n   <polyline points='56.61,596.64 59.35,596.64' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='56.61,446.88 59.35,446.88' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='56.61,297.11 59.35,297.11' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='56.61,147.35 59.35,147.35' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <polyline points='386.93,623.75 386.93,621.01' fill='none' stroke='#333333' stroke-opacity='1' stroke-width='1.07' stroke-linejoin='round' stroke-linecap='butt'/>\n   <text x='340.7' y='637.39' font-size='12pt' font-family='Arial' fill='#4D4D4D' fill-opacity='1'>Hertfordshire<\/text>\n   <rect x='109.91' y='651.72' width='554.04' height='62.8' fill='#FFFFFF' fill-opacity='1' stroke='none'/>\n   <rect x='115.39' y='657.2' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>\n   <rect x='116.1' y='657.91' width='15.86' height='15.86' fill='#08519C' fill-opacity='1' stroke='none'/>\n   <rect x='115.39' y='674.48' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>\n   <rect x='116.1' y='675.19' width='15.86' height='15.86' fill='#3182BD' fill-opacity='1' stroke='none'/>\n   <rect x='115.39' y='691.76' width='17.28' height='17.28' fill='#FFFFFF' fill-opacity='1' stroke='none'/>\n   <rect x='116.1' y='692.47' width='15.86' height='15.86' fill='#6BAED6' fill-opacity='1' stroke='none'/>\n   <text x='138.15' y='671.57' font-size='12pt' font-family='Arial'>Total places created between May 2010 and May 2025<\/text>\n   <text x='138.15' y='688.85' font-size='12pt' font-family='Arial'>New places planned for delivery between May 2025 and September 2027<\/text>\n   <text x='138.15' y='706.13' font-size='12pt' font-family='Arial'>Estimated additional places still needed to meet demand in 2027/28<\/text>\n   <text x='59.35' y='22.66' font-size='18pt' font-family='Arial'>Chart showing total places created, new places<\/text>\n   <text x='59.35' y='48.58' font-size='18pt' font-family='Arial'>        planned for delivery and estimated additional places needed<\/text>\n   <text x='59.35' y='74.5' font-size='18pt' font-family='Arial'>        to meet demand, by Local Authority compared to England<\/text>\n  <\/g>\n <\/g>\n<\/svg>",
+        "js": null,
+        "uid": "svg_1c8e67e765ebdba2",
+        "ratio": 1,
+        "settings": {
+          "tooltip": {
+            "css": ".tooltip_SVGID_ { background-color:white; color:black; padding: 5px; border: 1px solid #ccc; ; position:absolute;pointer-events:none;z-index:9999;}",
+            "placement": "doc",
+            "opacity": 0.9,
+            "offx": 10,
+            "offy": 10,
+            "use_cursor_pos": true,
+            "use_fill": false,
+            "use_stroke": false,
+            "delay_over": 200,
+            "delay_out": 500
           },
-          "yaxis": {
-            "domain": [
-              0,
-              1
+          "hover": {
+            "css": ".hover_data_SVGID_ { fill-opacity:0.7;cursor:pointer; }",
+            "reactive": true,
+            "nearest_distance": null,
+            "linked": false
+          },
+          "hover_inv": {
+            "css": ""
+          },
+          "hover_key": {
+            "css": ".hover_key_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_key_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_key_SVGID_ { fill:orange;stroke:black; }\nline.hover_key_SVGID_, polyline.hover_key_SVGID_ { fill:none;stroke:orange; }\nrect.hover_key_SVGID_, polygon.hover_key_SVGID_, path.hover_key_SVGID_ { fill:orange;stroke:none; }\nimage.hover_key_SVGID_ { stroke:orange; }",
+            "reactive": true
+          },
+          "hover_theme": {
+            "css": ".hover_theme_SVGID_ { fill:orange;stroke:black;cursor:pointer; }\ntext.hover_theme_SVGID_ { stroke:none;fill:orange; }\ncircle.hover_theme_SVGID_ { fill:orange;stroke:black; }\nline.hover_theme_SVGID_, polyline.hover_theme_SVGID_ { fill:none;stroke:orange; }\nrect.hover_theme_SVGID_, polygon.hover_theme_SVGID_, path.hover_theme_SVGID_ { fill:orange;stroke:none; }\nimage.hover_theme_SVGID_ { stroke:orange; }",
+            "reactive": true
+          },
+          "select": {
+            "css": ".select_data_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_data_SVGID_ { stroke:none;fill:red; }\ncircle.select_data_SVGID_ { fill:red;stroke:black; }\nline.select_data_SVGID_, polyline.select_data_SVGID_ { fill:none;stroke:red; }\nrect.select_data_SVGID_, polygon.select_data_SVGID_, path.select_data_SVGID_ { fill:red;stroke:none; }\nimage.select_data_SVGID_ { stroke:red; }",
+            "type": "none",
+            "only_shiny": true,
+            "selected": [
+
             ],
-            "automargin": true,
-            "title": ""
+            "linked": false
           },
-          "xaxis": {
-            "domain": [
-              0,
-              1
+          "select_inv": {
+            "css": ""
+          },
+          "select_key": {
+            "css": ".select_key_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_key_SVGID_ { stroke:none;fill:red; }\ncircle.select_key_SVGID_ { fill:red;stroke:black; }\nline.select_key_SVGID_, polyline.select_key_SVGID_ { fill:none;stroke:red; }\nrect.select_key_SVGID_, polygon.select_key_SVGID_, path.select_key_SVGID_ { fill:red;stroke:none; }\nimage.select_key_SVGID_ { stroke:red; }",
+            "type": "single",
+            "only_shiny": true,
+            "selected": [
+
+            ]
+          },
+          "select_theme": {
+            "css": ".select_theme_SVGID_ { fill:red;stroke:black;cursor:pointer; }\ntext.select_theme_SVGID_ { stroke:none;fill:red; }\ncircle.select_theme_SVGID_ { fill:red;stroke:black; }\nline.select_theme_SVGID_, polyline.select_theme_SVGID_ { fill:none;stroke:red; }\nrect.select_theme_SVGID_, polygon.select_theme_SVGID_, path.select_theme_SVGID_ { fill:red;stroke:none; }\nimage.select_theme_SVGID_ { stroke:red; }",
+            "type": "single",
+            "only_shiny": true,
+            "selected": [
+
+            ]
+          },
+          "zoom": {
+            "min": 1,
+            "max": 1,
+            "duration": 300,
+            "default_on": false
+          },
+          "toolbar": {
+            "position": "topright",
+            "pngname": "diagram",
+            "tooltips": null,
+            "fixed": false,
+            "hidden": [
+
             ],
-            "automargin": true,
-            "title": "",
-            "categoryorder": "array",
-            "categoryarray": "Hertfordshire"
+            "delay_over": 200,
+            "delay_out": 500
           },
-          "barmode": "bar",
-          "uniformtext": {
-            "minsize": 12,
-            "mode": "hide"
-          },
-          "legend": {
-            "orientation": "h"
-          },
-          "font": {
-            "family": "Arial",
-            "size": 14
-          },
-          "title": {
-            "text": "Chart showing total places created, new places planned for delivery and estimated additional places needed to meet demand, by Local Authority compared to England",
-            "font": {
-              "color": "#ffffff"
-            }
-          },
-          "hovermode": "closest",
-          "showlegend": true
-        },
-        "source": "A",
-        "config": {
-          "modeBarButtonsToAdd": [
-            "hoverclosest",
-            "hovercompare"
-          ],
-          "showSendToCloud": false,
-          "displayModeBar": false
-        },
-        "data": [
-          {
-            "hoverinfo": "text",
-            "type": "bar",
-            "marker": {
-              "color": "rgba(31,119,180,1)",
-              "line": {
-                "color": "rgba(31,119,180,1)"
-              }
-            },
-            "error_y": {
-              "color": "rgba(31,119,180,1)"
-            },
-            "error_x": {
-              "color": "rgba(31,119,180,1)"
-            },
-            "xaxis": "x",
-            "yaxis": "y",
-            "frame": null
-          },
-          {
-            "hoverinfo": "text",
-            "type": "bar",
-            "x": "Hertfordshire",
-            "y": 16196,
-            "marker": {
-              "color": "#08519c",
-              "line": {
-                "color": "rgba(255,127,14,1)"
-              }
-            },
-            "name": "Total places created between May 2010 and May 2024",
-            "text": "16,196",
-            "textposition": "inside",
-            "textfont": {
-              "color": "#FFF"
-            },
-            "width": 0.20000000000000001,
-            "error_y": {
-              "color": "rgba(255,127,14,1)"
-            },
-            "error_x": {
-              "color": "rgba(255,127,14,1)"
-            },
-            "xaxis": "x",
-            "yaxis": "y",
-            "frame": null
-          },
-          {
-            "hoverinfo": "text",
-            "type": "bar",
-            "x": "Hertfordshire",
-            "y": 385,
-            "marker": {
-              "color": "#3182bd",
-              "line": {
-                "color": "rgba(44,160,44,1)"
-              }
-            },
-            "name": "New places planned for delivery between May 2024 and September 2026",
-            "text": "385",
-            "textposition": "outside",
-            "cliponaxis": false,
-            "textfont": {
-              "color": "#000"
-            },
-            "width": 0.20000000000000001,
-            "error_y": {
-              "color": "rgba(44,160,44,1)"
-            },
-            "error_x": {
-              "color": "rgba(44,160,44,1)"
-            },
-            "xaxis": "x",
-            "yaxis": "y",
-            "frame": null
-          },
-          {
-            "hoverinfo": "text",
-            "type": "bar",
-            "x": "Hertfordshire",
-            "y": 450,
-            "marker": {
-              "color": "#6baed6",
-              "line": {
-                "color": "rgba(214,39,40,1)"
-              }
-            },
-            "name": "Estimated additional places still needed to meet demand in 2026/27",
-            "text": "450",
-            "textposition": "outside",
-            "cliponaxis": false,
-            "textfont": {
-              "color": "#000"
-            },
-            "width": 0.20000000000000001,
-            "error_y": {
-              "color": "rgba(214,39,40,1)"
-            },
-            "error_x": {
-              "color": "rgba(214,39,40,1)"
-            },
-            "xaxis": "x",
-            "yaxis": "y",
-            "frame": null
+          "sizing": {
+            "rescale": true,
+            "width": 1
           }
-        ],
-        "highlight": {
-          "on": "plotly_click",
-          "persistent": false,
-          "dynamic": false,
-          "selectize": false,
-          "opacityDim": 0.20000000000000001,
-          "selected": {
-            "opacity": 1
-          },
-          "debounce": 0
-        },
-        "shinyEvents": [
-          "plotly_hover",
-          "plotly_click",
-          "plotly_selected",
-          "plotly_relayout",
-          "plotly_brushed",
-          "plotly_brushing",
-          "plotly_clickannotation",
-          "plotly_doubleclick",
-          "plotly_deselect",
-          "plotly_afterplot",
-          "plotly_sunburstclick"
-        ],
-        "base_url": "https://plot.ly"
+        }
       },
       "evals": [
 
@@ -219,95 +234,177 @@
       ],
       "deps": [
         {
-          "name": "setprototypeof",
-          "version": "0.1",
+          "name": "liberation-sans",
+          "version": "0.5.1",
           "src": {
-            "href": "setprototypeof-0.1"
-          },
-          "meta": null,
-          "script": "setprototypeof.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "typedarray",
-          "version": "0.1",
-          "src": {
-            "href": "typedarray-0.1"
-          },
-          "meta": null,
-          "script": "typedarray.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": false
-        },
-        {
-          "name": "jquery",
-          "version": "3.5.1",
-          "src": {
-            "href": "jquery-3.5.1"
-          },
-          "meta": null,
-          "script": "jquery.min.js",
-          "stylesheet": null,
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "crosstalk",
-          "version": "1.2.1",
-          "src": {
-            "href": "crosstalk-1.2.1"
-          },
-          "meta": null,
-          "script": "js/crosstalk.min.js",
-          "stylesheet": "css/crosstalk.min.css",
-          "head": null,
-          "attachment": null,
-          "all_files": true
-        },
-        {
-          "name": "plotly-htmlwidgets-css",
-          "version": "2.11.1",
-          "src": {
-            "href": "plotly-htmlwidgets-css-2.11.1"
+            "href": "liberation-sans-0.5.1"
           },
           "meta": null,
           "script": null,
-          "stylesheet": "plotly-htmlwidgets.css",
+          "stylesheet": "css/liberation-sans.css",
           "head": null,
           "attachment": null,
-          "all_files": false
+          "package": null,
+          "all_files": true
         },
         {
-          "name": "plotly-main",
-          "version": "2.11.1",
+          "name": "liberation-serif",
+          "version": "0.5.1",
           "src": {
-            "href": "plotly-main-2.11.1"
+            "href": "liberation-serif-0.5.1"
           },
           "meta": null,
-          "script": "plotly-latest.min.js",
-          "stylesheet": null,
+          "script": null,
+          "stylesheet": "css/liberation-serif.css",
           "head": null,
           "attachment": null,
-          "all_files": false
+          "package": null,
+          "all_files": true
+        },
+        {
+          "name": "liberation-mono",
+          "version": "0.5.1",
+          "src": {
+            "href": "liberation-mono-0.5.1"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "css/liberation-mono.css",
+          "head": null,
+          "attachment": null,
+          "package": null,
+          "all_files": true
         }
       ]
     },
     "pupil_growth": {
-      "html": "<div class=\"small-box bg-blue\">\n  <div class=\"inner\">\n    <h3>+17.5%<\/h3>\n    <p>Actual change in secondary pupil numbers 2009/10 to 2024/25<\/p>\n  <\/div>\n<\/div>",
+      "html": "<div class=\"card bslib-card bslib-mb-spacing html-fill-item html-fill-container bslib-value-box bg-primary\" data-bslib-card-init data-require-bs-caller=\"card() value_box()\" data-require-bs-version=\"5 5\">\n  <div class=\"card-body bslib-gap-spacing html-fill-item html-fill-container\" style=\"margin-top:auto;margin-bottom:auto;flex:1 1 auto;\">\n    <div class=\"value-box-area html-fill-item html-fill-container\">\n      <p class=\"value-box-title\">Actual change in secondary pupil numbers 2009/10 to 2025/26<\/p>\n      <p class=\"value-box-value\">+17.5%<\/p>\n    <\/div>\n  <\/div>\n  <script data-bslib-card-init>bslib.Card.initializeAllCards();<\/script>\n<\/div>",
       "deps": [
-
+        {
+          "name": "htmltools-fill",
+          "version": "0.5.9",
+          "src": {
+            "href": "htmltools-fill-0.5.9"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "fill.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-js",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-js-0.11.0"
+          },
+          "meta": null,
+          "script": [
+            {
+              "src": "components.min.js"
+            },
+            {
+              "src": "web-components.min.js",
+              "type": "module"
+            }
+          ],
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-css",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-css-0.11.0"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "components.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-tag-require",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-tag-require-0.11.0"
+          },
+          "meta": null,
+          "script": "tag-require.js",
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        }
       ]
     },
     "total_funding_box": {
-      "html": "<div class=\"small-box bg-blue\">\n  <div class=\"inner\">\n    <h3>£326m<\/h3>\n    <p>Total primary and secondary basic need funding to create new places 2011 to 2026<\/p>\n  <\/div>\n<\/div>",
+      "html": "<div class=\"card bslib-card bslib-mb-spacing html-fill-item html-fill-container bslib-value-box bg-primary\" data-bslib-card-init data-require-bs-caller=\"card() value_box()\" data-require-bs-version=\"5 5\">\n  <div class=\"card-body bslib-gap-spacing html-fill-item html-fill-container\" style=\"margin-top:auto;margin-bottom:auto;flex:1 1 auto;\">\n    <div class=\"value-box-area html-fill-item html-fill-container\">\n      <p class=\"value-box-title\">Total primary and secondary basic need funding to create new places 2028<\/p>\n      <p class=\"value-box-value\">£341m<\/p>\n    <\/div>\n  <\/div>\n  <script data-bslib-card-init>bslib.Card.initializeAllCards();<\/script>\n<\/div>",
       "deps": [
-
+        {
+          "name": "htmltools-fill",
+          "version": "0.5.9",
+          "src": {
+            "href": "htmltools-fill-0.5.9"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "fill.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-js",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-js-0.11.0"
+          },
+          "meta": null,
+          "script": [
+            {
+              "src": "components.min.js"
+            },
+            {
+              "src": "web-components.min.js",
+              "type": "module"
+            }
+          ],
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-css",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-css-0.11.0"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "components.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-tag-require",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-tag-require-0.11.0"
+          },
+          "meta": null,
+          "script": "tag-require.js",
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        }
       ]
     }
   }
