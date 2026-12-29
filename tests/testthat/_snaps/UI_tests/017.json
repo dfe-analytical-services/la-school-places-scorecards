@@ -6,23 +6,200 @@
     "tabs": "cost"
   },
   "output": {
-    "cost_table": "<table  class = 'table shiny-table table- spacing-s' style = 'width:auto;'>\n<thead> <tr> <th style='text-align: right;'> Type <\/th> <th style='text-align: right;'> England <\/th>  <\/tr> <\/thead> <tbody>\n  <tr> <td align=\"right\"> New School <\/td> <td align=\"right\"> £29,579 <\/td> <\/tr>\n  <tr> <td align=\"right\"> Permanent Expansion <\/td> <td align=\"right\"> £28,127 <\/td> <\/tr>\n  <tr> <td align=\"right\"> Temporary Expansion <\/td> <td align=\"right\"> £10,854 <\/td> <\/tr>\n   <\/tbody> <\/table>",
+    "cost_table": "<table  class = 'table shiny-table table- spacing-s' style = 'width:auto;'>\n<thead> <tr> <th style='text-align: right;'> Type <\/th> <th style='text-align: right;'> England <\/th>  <\/tr> <\/thead> <tbody>\n  <tr> <td align=\"right\"> New School <\/td> <td align=\"right\"> £30,394 <\/td> <\/tr>\n  <tr> <td align=\"right\"> Permanent Expansion <\/td> <td align=\"right\"> £28,902 <\/td> <\/tr>\n  <tr> <td align=\"right\"> Temporary Expansion <\/td> <td align=\"right\"> £11,153 <\/td> <\/tr>\n   <\/tbody> <\/table>",
     "new_box": {
-      "html": "<div class=\"small-box bg-blue\">\n  <div class=\"inner\">\n    <h3>12<\/h3>\n    <p>New secondary schools projects in England<\/p>\n  <\/div>\n<\/div>",
+      "html": "<div class=\"card bslib-card bslib-mb-spacing html-fill-item html-fill-container bslib-value-box bg-info\" data-bslib-card-init data-require-bs-caller=\"card() value_box()\" data-require-bs-version=\"5 5\">\n  <div class=\"card-body bslib-gap-spacing html-fill-item html-fill-container\" style=\"margin-top:auto;margin-bottom:auto;flex:1 1 auto;\">\n    <div class=\"value-box-area html-fill-item html-fill-container\">\n      <p class=\"value-box-title\">New secondary schools projects in England<\/p>\n      <p class=\"value-box-value\">12<\/p>\n    <\/div>\n  <\/div>\n  <script data-bslib-card-init>bslib.Card.initializeAllCards();<\/script>\n<\/div>",
       "deps": [
-
+        {
+          "name": "htmltools-fill",
+          "version": "0.5.9",
+          "src": {
+            "href": "htmltools-fill-0.5.9"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "fill.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-js",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-js-0.11.0"
+          },
+          "meta": null,
+          "script": [
+            {
+              "src": "components.min.js"
+            },
+            {
+              "src": "web-components.min.js",
+              "type": "module"
+            }
+          ],
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-css",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-css-0.11.0"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "components.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-tag-require",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-tag-require-0.11.0"
+          },
+          "meta": null,
+          "script": "tag-require.js",
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        }
       ]
     },
     "perm_box": {
-      "html": "<div class=\"small-box bg-blue\">\n  <div class=\"inner\">\n    <h3>144<\/h3>\n    <p>Permanent secondary expansion projects in England<\/p>\n  <\/div>\n<\/div>",
+      "html": "<div class=\"card bslib-card bslib-mb-spacing html-fill-item html-fill-container bslib-value-box bg-info\" data-bslib-card-init data-require-bs-caller=\"card() value_box()\" data-require-bs-version=\"5 5\">\n  <div class=\"card-body bslib-gap-spacing html-fill-item html-fill-container\" style=\"margin-top:auto;margin-bottom:auto;flex:1 1 auto;\">\n    <div class=\"value-box-area html-fill-item html-fill-container\">\n      <p class=\"value-box-title\">Permanent secondary expansion projects in England<\/p>\n      <p class=\"value-box-value\">144<\/p>\n    <\/div>\n  <\/div>\n  <script data-bslib-card-init>bslib.Card.initializeAllCards();<\/script>\n<\/div>",
       "deps": [
-
+        {
+          "name": "htmltools-fill",
+          "version": "0.5.9",
+          "src": {
+            "href": "htmltools-fill-0.5.9"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "fill.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-js",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-js-0.11.0"
+          },
+          "meta": null,
+          "script": [
+            {
+              "src": "components.min.js"
+            },
+            {
+              "src": "web-components.min.js",
+              "type": "module"
+            }
+          ],
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-css",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-css-0.11.0"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "components.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-tag-require",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-tag-require-0.11.0"
+          },
+          "meta": null,
+          "script": "tag-require.js",
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        }
       ]
     },
     "temp_box": {
-      "html": "<div class=\"small-box bg-blue\">\n  <div class=\"inner\">\n    <h3>41<\/h3>\n    <p>Temporary secondary expansion projects in England <\/p>\n  <\/div>\n<\/div>",
+      "html": "<div class=\"card bslib-card bslib-mb-spacing html-fill-item html-fill-container bslib-value-box bg-info\" data-bslib-card-init data-require-bs-caller=\"card() value_box()\" data-require-bs-version=\"5 5\">\n  <div class=\"card-body bslib-gap-spacing html-fill-item html-fill-container\" style=\"margin-top:auto;margin-bottom:auto;flex:1 1 auto;\">\n    <div class=\"value-box-area html-fill-item html-fill-container\">\n      <p class=\"value-box-title\">Temporary secondary expansion projects in England <\/p>\n      <p class=\"value-box-value\">41<\/p>\n    <\/div>\n  <\/div>\n  <script data-bslib-card-init>bslib.Card.initializeAllCards();<\/script>\n<\/div>",
       "deps": [
-
+        {
+          "name": "htmltools-fill",
+          "version": "0.5.9",
+          "src": {
+            "href": "htmltools-fill-0.5.9"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "fill.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-js",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-js-0.11.0"
+          },
+          "meta": null,
+          "script": [
+            {
+              "src": "components.min.js"
+            },
+            {
+              "src": "web-components.min.js",
+              "type": "module"
+            }
+          ],
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-component-css",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-component-css-0.11.0"
+          },
+          "meta": null,
+          "script": null,
+          "stylesheet": "components.css",
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        },
+        {
+          "name": "bslib-tag-require",
+          "version": "0.11.0",
+          "src": {
+            "href": "bslib-tag-require-0.11.0"
+          },
+          "meta": null,
+          "script": "tag-require.js",
+          "stylesheet": null,
+          "head": null,
+          "attachment": null,
+          "all_files": true
+        }
       ]
     }
   }
